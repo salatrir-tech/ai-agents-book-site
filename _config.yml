@@ -1,0 +1,33 @@
+title: "وكلاء الذكاء الاصطناعي"
+description: "ملخّصات كتاب «كيف أدير وكلاء الذكاء الاصطناعي؟ — النسخة الموسّعة» ليونس المحتفظ"
+url: "https://gpt6.agency"
+baseurl: ""
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - index.html.bak
+  - about.html.bak
+  - style.css
+  - sitemap.xml
+  - intro.html
+  - appendix.html
+  - chapter-1.html
+  - chapter-2.html
+  - chapter-3.html
+  - chapter-4.html
+  - chapter-5.html
+  - chapter-6.html
+  - chapter-7.html
+  - chapter-8.html
+  - chapter-9.html
+  - chapter-10.html
+  - chapter-11.html
+  - chapter-12.html
+  - conv_ar.py
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: article
