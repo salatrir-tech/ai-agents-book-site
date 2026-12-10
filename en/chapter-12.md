@@ -17,7 +17,7 @@ permalink: "/en/chapter-12.html"
 <rect x="30" y="26" width="150" height="120" rx="10" fill="#0d3b66"/>
 <text x="105" y="54" text-anchor="middle" fill="#fff" font-weight="700">Week 1</text>
 <text x="105" y="78" text-anchor="middle" fill="#dbe7f0" font-size="11">one repeated task</text>
-<text x="105" y="98" text-anchor="middle" fill="#dbe7f0" font-size="11">its steps today and who reviews</text>
+<text x="105" y="98" text-anchor="middle" fill="#dbe7f0" font-size="11">its steps and who reviews</text>
 <text x="105" y="118" text-anchor="middle" fill="#dbe7f0" font-size="11">a de-identified sample</text>
 <rect x="200" y="26" width="150" height="120" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
 <text x="275" y="54" text-anchor="middle" fill="#0d3b66" font-weight="700">Week 2</text>
