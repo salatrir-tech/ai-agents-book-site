@@ -17,8 +17,8 @@ permalink: "/en/appendix.html"
 <rect x="30" y="24" width="170" height="120" rx="10" fill="#0d3b66"/>
 <text x="115" y="52" text-anchor="middle" fill="#fff" font-weight="700">Instruction templates</text>
 <text x="115" y="76" text-anchor="middle" fill="#dbe7f0" font-size="11">15 templates to copy</text>
-<text x="115" y="98" text-anchor="middle" fill="#dbe7f0" font-size="11">sorting · search · extraction · comparison</text>
-<text x="115" y="120" text-anchor="middle" fill="#dbe7f0" font-size="11">support · review · reporting</text>
+<text x="115" y="98" text-anchor="middle" fill="#dbe7f0" font-size="11">sort, search, extract, compare</text>
+<text x="115" y="120" text-anchor="middle" fill="#dbe7f0" font-size="11">support · review · reports</text>
 <rect x="210" y="24" width="170" height="120" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
 <text x="295" y="52" text-anchor="middle" fill="#0d3b66" font-weight="700">Structures</text>
 <text x="295" y="76" text-anchor="middle" fill="#5b6773" font-size="11">a team structure with limits</text>
@@ -39,7 +39,7 @@ permalink: "/en/appendix.html"
 <text x="380" y="216" text-anchor="middle" fill="#8c1c2b" font-size="11.5">writing a limit in the instructions does not by itself block access to an unrestricted tool; permission is set in the platform</text>
 <rect x="20" y="240" width="720" height="76" rx="8" fill="#eef5f9" stroke="#0d3b66"/>
 <text x="380" y="266" text-anchor="middle" fill="#0d3b66" font-weight="700">Five multi-agent paths</text>
-<text x="380" y="290" text-anchor="middle" fill="#5b6773" font-size="11.5">research then edit and review · a shop order and customer service · publishing marketing content · analysing spend and raising an alert</text>
+<text x="380" y="290" text-anchor="middle" fill="#5b6773" font-size="11.5">research, then edit and review · a shop order and support · publishing content · spend analysis</text>
 <text x="380" y="310" text-anchor="middle" fill="#5b6773" font-size="11.5">the roles are logical responsibilities; not every one of them needs its own agent</text>
 </g></svg>
 <figcaption>Drawn for this site: the contents of the practical appendix.</figcaption>
