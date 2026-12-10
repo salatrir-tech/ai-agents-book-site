@@ -14,7 +14,7 @@ permalink: "/en/chapter-6.html"
 <figure>
 <svg viewBox="0 0 760 320" role="img" aria-label="The path of connecting an agent to a shop system" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
-<rect x="24" y="30" width="140" height="58" rx="8" fill="#0d3b66"/><text x="94" y="55" text-anchor="middle" fill="#fff" font-weight="700">Event</text><text x="94" y="74" text-anchor="middle" fill="#dbe7f0" font-size="11.5">webhook or scheduled check</text>
+<rect x="24" y="30" width="140" height="58" rx="8" fill="#0d3b66"/><text x="94" y="55" text-anchor="middle" fill="#fff" font-weight="700">Event</text><text x="94" y="74" text-anchor="middle" fill="#dbe7f0" font-size="11.5">webhook or polling</text>
 <rect x="184" y="30" width="130" height="58" rx="8" fill="#eef5f9" stroke="#0d3b66"/><text x="249" y="55" text-anchor="middle" fill="#0d3b66" font-weight="700">Verify</text><text x="249" y="74" text-anchor="middle" fill="#5b6773" font-size="11.5">signature, no duplicates</text>
 <rect x="334" y="30" width="130" height="58" rx="8" fill="#eef5f9" stroke="#0d3b66"/><text x="399" y="55" text-anchor="middle" fill="#0d3b66" font-weight="700">Read</text><text x="399" y="74" text-anchor="middle" fill="#5b6773" font-size="11.5">API with read permission</text>
 <rect x="484" y="30" width="130" height="58" rx="8" fill="#eef5f9" stroke="#0d3b66"/><text x="549" y="55" text-anchor="middle" fill="#0d3b66" font-weight="700">Hand over</text><text x="549" y="74" text-anchor="middle" fill="#5b6773" font-size="11.5">facts and their source</text>
