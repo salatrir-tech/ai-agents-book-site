@@ -11,18 +11,3 @@ langs:
     label: "English"
     dir: ltr
     hub: "/en/index.html"
-  - code: fr
-    prefix: "fr"
-    label: "Français"
-    dir: ltr
-    hub: "/fr/index.html"
-  - code: es
-    prefix: "es"
-    label: "Español"
-    dir: ltr
-    hub: "/es/index.html"
-  - code: de
-    prefix: "de"
-    label: "Deutsch"
-    dir: ltr
-    hub: "/de/index.html"
