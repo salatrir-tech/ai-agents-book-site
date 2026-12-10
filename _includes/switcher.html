@@ -1,0 +1,12 @@
+{% assign langs = site.data.site.langs %}
+<nav class="langsw" aria-label="Language">
+{% if page.slug %}
+{% for lc in langs %}{% if page.available contains lc.code %}{% if lc.prefix == "" %}{% assign hp = page.slug | prepend: "/" | append: ".html" %}{% else %}{% assign hp = page.slug | prepend: "/" | prepend: lc.prefix | append: ".html" %}{% endif %}
+<a href="{{ hp }}" hreflang="{{ lc.code }}"{% if lc.code == page.lang %} class="on"{% endif %}>{{ lc.label }}</a>
+{% endif %}{% endfor %}
+{% else %}
+{% for lc in langs %}
+<a href="{{ lc.hub }}" hreflang="{{ lc.code }}"{% if lc.code == page.lang %} class="on"{% endif %}>{{ lc.label }}</a>
+{% endfor %}
+{% endif %}
+</nav>

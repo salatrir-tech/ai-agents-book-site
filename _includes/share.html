@@ -1,0 +1,11 @@
+{% assign url = site.url | append: page.url %}
+{% assign t = page.title | url_encode %}
+<div class="share">
+{% assign S = site.data.strings[page.lang] %}
+<p>{{ S.share_label }}</p>
+<a href="https://x.com/intent/post?text={{ t }}&url={{ url | url_encode }}" rel="noopener nofollow" target="_blank">X</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u={{ url | url_encode }}" rel="noopener nofollow" target="_blank">فيسبوك</a>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url={{ url | url_encode }}" rel="noopener nofollow" target="_blank">لينكدإن</a>
+<a href="https://api.whatsapp.com/send?text={{ t }}%20{{ url | url_encode }}" rel="noopener nofollow" target="_blank">واتساب</a>
+<a href="https://t.me/share/url?url={{ url | url_encode }}&text={{ t }}" rel="noopener nofollow" target="_blank">تيليغرام</a>
+</div>

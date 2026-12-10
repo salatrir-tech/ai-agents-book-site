@@ -1,0 +1,25 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign L = site.data.site.langs | where: "code", page.lang | first %}
+{% assign url = site.url | append: page.url %}
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.desc }}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="canonical" href="{{ url }}">
+{% for lc in page.available %}{% assign LL = site.data.site.langs | where: "code", lc | first %}{% if LL.prefix == "" %}{% assign hp = page.slug | prepend: "/" | append: ".html" %}{% else %}{% assign hp = page.slug | prepend: "/" | prepend: LL.prefix | append: ".html" %}{% endif %}
+<link rel="alternate" hreflang="{{ lc }}" href="{{ site.url }}{{ hp }}">
+{% endfor %}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Agents">
+<meta property="og:locale" content="{{ page.lang }}">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.desc }}">
+<meta property="og:url" content="{{ url }}">
+<meta property="og:image" content="{{ site.url }}{{ page.og }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page.title }}">
+<meta name="twitter:description" content="{{ page.desc }}">
+<meta name="twitter:image" content="{{ site.url }}{{ page.og }}">
