@@ -1,0 +1,120 @@
+# Pages CMS configuration for the AI agents book site
+media:
+  input: assets/uploads
+  output: /assets/uploads
+  rename: safe
+content:
+  - name: articles_ar
+    label: Articles - Arabic (العربية)
+    type: collection
+    path: ""
+    format: md
+    filename:
+      template: "{fields.slug}.md"
+    view:
+      fields: [title, slug]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: slug, label: File name / URL (no spaces, no .md), type: string, required: true }
+      - { name: lang, label: Language, type: string, default: ar }
+      - { name: desc, label: Meta description, type: text }
+      - { name: og, label: Share image, type: image }
+      - name: available
+        label: Languages this article exists in
+        type: select
+        options:
+          multiple: true
+          values: [ar, en, fr, es, de]
+      - { name: body, label: Article text, type: rich-text }
+
+  - name: articles_en
+    label: Articles - English
+    type: collection
+    path: "en"
+    format: md
+    filename:
+      template: "{fields.slug}.md"
+    view:
+      fields: [title, slug]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: slug, label: File name / URL (no spaces, no .md), type: string, required: true }
+      - { name: lang, label: Language, type: string, default: en }
+      - { name: desc, label: Meta description, type: text }
+      - { name: og, label: Share image, type: image }
+      - name: available
+        label: Languages this article exists in
+        type: select
+        options:
+          multiple: true
+          values: [ar, en, fr, es, de]
+      - { name: body, label: Article text, type: rich-text }
+
+  - name: articles_fr
+    label: Articles - Français
+    type: collection
+    path: "fr"
+    format: md
+    filename:
+      template: "{fields.slug}.md"
+    view:
+      fields: [title, slug]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: slug, label: File name / URL (no spaces, no .md), type: string, required: true }
+      - { name: lang, label: Language, type: string, default: fr }
+      - { name: desc, label: Meta description, type: text }
+      - { name: og, label: Share image, type: image }
+      - name: available
+        label: Languages this article exists in
+        type: select
+        options:
+          multiple: true
+          values: [ar, en, fr, es, de]
+      - { name: body, label: Article text, type: rich-text }
+
+  - name: articles_es
+    label: Articles - Español
+    type: collection
+    path: "es"
+    format: md
+    filename:
+      template: "{fields.slug}.md"
+    view:
+      fields: [title, slug]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: slug, label: File name / URL (no spaces, no .md), type: string, required: true }
+      - { name: lang, label: Language, type: string, default: es }
+      - { name: desc, label: Meta description, type: text }
+      - { name: og, label: Share image, type: image }
+      - name: available
+        label: Languages this article exists in
+        type: select
+        options:
+          multiple: true
+          values: [ar, en, fr, es, de]
+      - { name: body, label: Article text, type: rich-text }
+
+  - name: articles_de
+    label: Articles - Deutsch
+    type: collection
+    path: "de"
+    format: md
+    filename:
+      template: "{fields.slug}.md"
+    view:
+      fields: [title, slug]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: slug, label: File name / URL (no spaces, no .md), type: string, required: true }
+      - { name: lang, label: Language, type: string, default: de }
+      - { name: desc, label: Meta description, type: text }
+      - { name: og, label: Share image, type: image }
+      - name: available
+        label: Languages this article exists in
+        type: select
+        options:
+          multiple: true
+          values: [ar, en, fr, es, de]
+      - { name: body, label: Article text, type: rich-text }
