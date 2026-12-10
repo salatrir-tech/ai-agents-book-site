@@ -1,0 +1,14 @@
+{% assign L = site.data.site.langs | where: "code", page.lang | first %}
+<!doctype html>
+<html lang="{{ page.lang }}" dir="{{ L.dir }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+{% include header.html %}
+<main><div class="wrap">
+{{ content }}
+{% include share.html %}
+</div></main>
+{% include footer.html %}
+</body></html>
