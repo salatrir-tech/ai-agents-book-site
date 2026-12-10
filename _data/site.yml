@@ -6,6 +6,11 @@ langs:
     label: "العربية"
     dir: rtl
     hub: "/index.html"
+  - code: fr
+    prefix: "fr"
+    label: "Français"
+    dir: ltr
+    hub: "/fr/index.html"
   - code: en
     prefix: "en"
     label: "English"
