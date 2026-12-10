@@ -1,5 +1,5 @@
-{% assign L = site.data.site.langs | where: "code", page.lang | first %}
-{% assign S = site.data.strings[page.lang] %}
+{% assign L = site.data.site.langs | where: "code", (page.lang | default: "ar") | first %}
+{% assign S = site.data.strings[page.lang | default: "ar"] %}
 <footer><div class="wrap">
 <p>{{ S.footer_note }}</p>
 <p><a href="{% if L.prefix == "" %}/about.html{% else %}/{{ L.prefix }}/about.html{% endif %}">{{ S.footer_about }}</a> · <a href="{{ site.data.site.buy }}" rel="noopener">{{ S.buy_btn }}</a></p>

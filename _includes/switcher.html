@@ -1,12 +1,14 @@
 {% assign langs = site.data.site.langs %}
+{% assign plang = page.lang | default: "ar" %}
+{% assign avail = page.available %}{% unless avail %}{% assign avail = plang | split: "," %}{% endunless %}
 <nav class="langsw" aria-label="Language">
 {% if page.slug %}
-{% for lc in langs %}{% if page.available contains lc.code %}{% if lc.prefix == "" %}{% assign hp = page.slug | prepend: "/" | append: ".html" %}{% else %}{% assign hp = page.slug | prepend: "/" | prepend: lc.prefix | append: ".html" %}{% endif %}
-<a href="{{ hp }}" hreflang="{{ lc.code }}"{% if lc.code == page.lang %} class="on"{% endif %}>{{ lc.label }}</a>
+{% for lc in langs %}{% if avail contains lc.code %}{% if lc.prefix == "" %}{% assign hp = page.slug | prepend: "/" | append: ".html" %}{% else %}{% assign hp = page.slug | prepend: "/" | prepend: lc.prefix | append: ".html" %}{% endif %}
+<a href="{{ hp }}" hreflang="{{ lc.code }}"{% if lc.code == plang %} class="on"{% endif %}>{{ lc.label }}</a>
 {% endif %}{% endfor %}
 {% else %}
 {% for lc in langs %}
-<a href="{{ lc.hub }}" hreflang="{{ lc.code }}"{% if lc.code == page.lang %} class="on"{% endif %}>{{ lc.label }}</a>
+<a href="{{ lc.hub }}" hreflang="{{ lc.code }}"{% if lc.code == plang %} class="on"{% endif %}>{{ lc.label }}</a>
 {% endfor %}
 {% endif %}
 </nav>

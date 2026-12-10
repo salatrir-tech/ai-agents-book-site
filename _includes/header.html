@@ -1,5 +1,5 @@
-{% assign L = site.data.site.langs | where: "code", page.lang | first %}
-{% assign S = site.data.strings[page.lang] %}
+{% assign L = site.data.site.langs | where: "code", (page.lang | default: "ar") | first %}
+{% assign S = site.data.strings[page.lang | default: "ar"] %}
 <header class="site"><div class="wrap bar">
 <a class="brand" href="{{ L.hub }}">{{ S.site }}</a>
 <nav><a href="{{ L.hub }}">{{ S.nav_home }}</a><a href="{{ L.hub }}#articles">{{ S.nav_articles }}</a><a href="{% if L.prefix == "" %}/about.html{% else %}/{{ L.prefix }}/about.html{% endif %}">{{ S.nav_about }}</a></nav>

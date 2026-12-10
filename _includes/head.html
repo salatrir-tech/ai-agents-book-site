@@ -1,13 +1,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% assign L = site.data.site.langs | where: "code", page.lang | first %}
+{% assign plang = page.lang | default: "ar" %}
+{% assign avail = page.available %}{% unless avail %}{% assign avail = plang | split: "," %}{% endunless %}
+{% assign L = site.data.site.langs | where: "code", plang | first %}
 {% assign url = site.url | append: page.url %}
 <title>{{ page.title }}</title>
 <meta name="description" content="{{ page.desc }}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="canonical" href="{{ url }}">
-{% for lc in page.available %}{% assign LL = site.data.site.langs | where: "code", lc | first %}{% if LL.prefix == "" %}{% assign hp = page.slug | prepend: "/" | append: ".html" %}{% else %}{% assign hp = page.slug | prepend: "/" | prepend: LL.prefix | append: ".html" %}{% endif %}
+{% for lc in avail %}{% assign LL = site.data.site.langs | where: "code", lc | first %}{% if LL.prefix == "" %}{% assign hp = page.slug | prepend: "/" | append: ".html" %}{% else %}{% assign hp = page.slug | prepend: "/" | prepend: LL.prefix | append: ".html" %}{% endif %}
 <link rel="alternate" hreflang="{{ lc }}" href="{{ site.url }}{{ hp }}">
 {% endfor %}
 <meta property="og:type" content="article">
