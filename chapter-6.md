@@ -5,7 +5,7 @@ slug: "chapter-6"
 title: "الفصل السادس: ربط الوكلاء بالأدوات والتطبيقات — ملخّص"
 desc: "ملخّص الفصل السادس: API والويب هوك وOAuth وMCP، أين تربط الأدوات، تمرير السياق بين الوكلاء، الصلاحيات، والأخطاء والسجلات."
 og: "/og-chapter-6.png"
-available: [ar]
+available: [ar, en]
 permalink: "/chapter-6.html"
 ---
 
