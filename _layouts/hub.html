@@ -1,4 +1,5 @@
-{% assign L = site.data.site.langs | where: "code", (page.lang | default: "ar") | first %}
+{% assign plang = page.lang | default: "ar" %}
+{% assign L = site.data.site.langs | where: "code", plang | first %}
 <!doctype html>
 <html lang="{{ page.lang }}" dir="{{ L.dir }}">
 <head>
