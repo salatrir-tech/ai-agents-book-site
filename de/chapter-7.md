@@ -12,6 +12,31 @@ permalink: "/de/chapter-7.html"
 <p class="lead">Mehrere Agenten zu haben macht kein Unternehmen, das sich selbst führt. Führbar wird ein Modell dadurch, dass jede Rolle weiß, was sie erhält, was sie weitergibt, was sie tun darf und wann sie anhält und eine Entscheidung verlangt.</p>
 
 <figure>
+<svg viewBox="0 0 760 254" role="img" aria-label="Die sechs Zustände einer Aufgabe" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="105" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="190" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Neu</text>
+<text x="190" y="82" text-anchor="middle" fill="#5b6773" font-size="11">nicht begonnen</text>
+<rect x="295" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Laufend</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">jemand trägt sie</text>
+<rect x="485" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="570" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Info fehlt</text>
+<text x="570" y="82" text-anchor="middle" fill="#5b6773" font-size="11">eine Frage</text>
+<rect x="105" y="138" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="190" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Wartet auf Prüfung</text>
+<text x="190" y="192" text-anchor="middle" fill="#5b6773" font-size="11">Entscheidung nötig</text>
+<rect x="295" y="138" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Fertig</text>
+<text x="380" y="192" text-anchor="middle" fill="#5b6773" font-size="11">nach einem Kriterium</text>
+<rect x="485" y="138" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="570" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Nicht machbar</text>
+<text x="570" y="192" text-anchor="middle" fill="#5b6773" font-size="11">mit einem Grund</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die sechs Aufgabenzustände, die Kapitel 7 für jede Rolle sichtbar macht.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="Der Arbeitszyklus von der Frage zur Nachverfolgung" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
 <rect x="18" y="30" width="130" height="56" rx="8" fill="#0d3b66"/><text x="83" y="54" text-anchor="middle" fill="#fff" font-weight="700">Neue Anfrage</text><text x="83" y="72" text-anchor="middle" fill="#dbe7f0" font-size="11">von Web oder Mail</text>
