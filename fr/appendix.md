@@ -12,6 +12,22 @@ permalink: "/fr/appendix.html"
 <p class="lead">L'annexe rassemble ce qu'on utilise au moment de travailler : des modèles prêts à adapter, des applications pour s'entraîner, une structure d'équipe, une matrice de permissions, un tableau de bord, des listes de contrôle, un journal de test et un protocole d'arrêt.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Comment utiliser un modèle de l’annexe" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Adapter les champs</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">supprimer l’inutile</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Tester sur des données</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">avant tout compte réel</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Régler les droits</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">dans la plateforme, pas le texte</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : les trois étapes que l’annexe exige avant d’utiliser un modèle.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="Le contenu de l'annexe pratique" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="14" y="22" width="176" height="78" rx="8" fill="#0d3b66"/><text x="102" y="46" text-anchor="middle" fill="#fff" font-weight="700">15 modèles</text><text x="102" y="66" text-anchor="middle" fill="#dbe7f0" font-size="11">de consignes prêtes</text><text x="102" y="84" text-anchor="middle" fill="#dbe7f0" font-size="11">à adapter</text>
