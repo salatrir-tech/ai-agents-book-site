@@ -11,6 +11,29 @@ permalink: "/fr/chapter-2.html"
 
 <p class="lead">« Améliorer le service client » décrit un souhait. Cela ne nomme aucun travail que l'on puisse confier ou juger. Un agent y lit l'écriture de réponses plus rapides, un autre l'analyse des réclamations, un troisième la modification de la réponse automatique, et il n'existe aucun test commun pour savoir si la tâche est finie.</p>
 
+<figure>
+<svg viewBox="0 0 760 170" role="img" aria-label="Les quatre éléments de toute tâche déléguée" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
+<rect x="22" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="107" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Résultat</text>
+<text x="107" y="92" text-anchor="middle" fill="#5b6773" font-size="12">ce que vous recevez</text>
+<path d="M196 82H212" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
+<rect x="212" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="297" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Périmètre</text>
+<text x="297" y="92" text-anchor="middle" fill="#5b6773" font-size="12">ce qui est dedans ou dehors</text>
+<path d="M386 82H402" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
+<rect x="402" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="487" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Critères d’acceptation</text>
+<text x="487" y="92" text-anchor="middle" fill="#5b6773" font-size="12">comment on juge la sortie</text>
+<path d="M576 82H592" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
+<rect x="592" y="34" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="677" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Limites d’exécution</text>
+<text x="677" y="92" text-anchor="middle" fill="#5b6773" font-size="12">quels outils sont permis</text>
+<defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#8aa4b8"/></marker></defs>
+</g></svg>
+<figcaption>Dessiné pour ce site : les quatre éléments que le chapitre 2 utilise pour transformer un but en tâche livrable.</figcaption>
+</figure>
+
 ## Partir du résultat, pas de la consigne
 
 Le chapitre transforme un objectif en quatre éléments : le <strong>livrable</strong> (ce que vous recevrez réellement : une liste de réclamations classées, un brouillon de réponse, une mise à jour documentée d'une fiche client), le <strong>périmètre</strong> (ce qui est dans la tâche et ce qui n'y est pas), les <strong>critères d'acceptation</strong> (des conditions vérifiables pour juger si le livrable est utilisable) et les <strong>limites d'exécution</strong> (les outils, les données et les actions autorisés).
