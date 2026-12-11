@@ -12,6 +12,22 @@ permalink: "/en/chapter-2.html"
 <p class="lead">"Improve customer service" describes a wish. It does not name work anyone can hand over or judge. One agent reads it as writing replies faster, another as analysing complaints, a third as changing the automatic reply, and there is no shared test for whether the task is finished.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Three classes of decision when information is unclear" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Continue</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">the information is enough</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Ask</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">the gap can be filled</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Stop and escalate</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">a right, money or a customer</text>
+</g></svg>
+<figcaption>Drawn for this site: the three decision classes chapter 2 defines for ambiguity.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 170" role="img" aria-label="The four elements of any delegated task" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
 <rect x="22" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
