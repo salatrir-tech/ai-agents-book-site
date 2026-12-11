@@ -12,6 +12,28 @@ permalink: "/fr/chapter-1.html"
 <p class="lead">Une tâche numérique peut se faire en une seule conversation, par un flux automatisé fixe, ou par un agent qui choisit ses étapes et ses outils pendant qu'il travaille. Le bon choix part de la nature de la tâche, pas de l'attrait du mot « agent ».</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Cinq niveaux d’autonomie" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="-5" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="64" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Suggère</text>
+<text x="64" y="82" text-anchor="middle" fill="#5b6773" font-size="11">sans exécuter</text>
+<rect x="153" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="222" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Prépare</text>
+<text x="222" y="82" text-anchor="middle" fill="#5b6773" font-size="11">puis revue</text>
+<rect x="311" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Action limitée</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">après contrôle</text>
+<rect x="469" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="538" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Choisit les étapes</text>
+<text x="538" y="82" text-anchor="middle" fill="#5b6773" font-size="11">dans les limites</text>
+<rect x="627" y="28" width="138" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="696" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Délégation large</text>
+<text x="696" y="82" text-anchor="middle" fill="#5b6773" font-size="11">sous supervision</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : l’échelle des cinq niveaux d’autonomie du chapitre 1.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="Les pièces d'un agent et la boucle qu'il exécute" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
 <rect x="30" y="30" width="230" height="70" rx="9" fill="#eef5f9" stroke="#0d3b66"/><text x="145" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700">Modèle</text><text x="145" y="80" text-anchor="middle" fill="#5b6773" font-size="12">lit, propose, rédige</text>
