@@ -12,6 +12,22 @@ permalink: "/de/intro.html"
 <p class="lead">Das Buch beginnt nicht mit "Wie nutze ich KI?". Es beginnt mit einer schwierigeren Frage: Welches Ergebnis will ich, wie viel von der Arbeit kann ich einem System übergeben, und wie prüfe ich, was es getan hat?</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Drei Fragen vor jeder Übergabe von Arbeit" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Welches Ergebnis will ich</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">und wer nutzt es</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Wie viel gebe ich ab</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">und was bleibt bei mir</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Wie prüfe ich</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">was wirklich geschah</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die drei Fragen, mit denen die Einleitung vor jeder Delegation beginnt.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 300" role="img" aria-label="Drei Stufen: Chat, Workflow, Agent" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15">
 <rect x="30" y="40" width="200" height="90" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
