@@ -22,10 +22,10 @@ permalink: "/es/chapter-10.html"
 <text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">casos reales y criterios</text>
 <rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
 <text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Comparación justa</text>
-<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">misma dificultad, mismas condiciones</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">mismas condiciones</text>
 <rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
 <text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Decisión</text>
-<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">mejorar, ampliar o parar</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">mejorar o parar</text>
 </g></svg>
 <figcaption>Dibujado para este sitio: el camino que une la medición con una decisión en el capítulo 10.</figcaption>
 </figure>
