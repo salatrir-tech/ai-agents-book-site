@@ -12,6 +12,22 @@ permalink: "/de/chapter-9.html"
 <p class="lead">Ein Agent kann eine Aufgabe korrekt abschließen und trotzdem ein Problem verursachen, weil er mehr Zugang hatte als nötig, feindlichen Text als Anweisung behandelte oder niemand eine Handlung prüfte, die sich nicht rückgängig machen lässt. Sicherheit beginnt beim Entwurf der Aufgabe und bei der Frage, wo ihre Grenzen liegen.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Drei Listen vor und nach jedem Lauf" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Vor dem Lauf</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Daten, Rechte, Schlüssel</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Während</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Werkzeuge, Quellen, Stopps</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Nach dem Lauf</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Wirkung, Protokoll, Aufräumen</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die drei Listen, die Kapitel 9 zusammenführt.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 340" role="img" aria-label="Die Schritte der Reaktion auf einen Vorfall" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="14" y="24" width="118" height="58" rx="8" fill="#8c1c2b"/><text x="73" y="48" text-anchor="middle" fill="#fff" font-weight="700">1. Schaden stoppen</text><text x="73" y="66" text-anchor="middle" fill="#f6dfe2" font-size="10.5">ohne Belege zu löschen</text>
