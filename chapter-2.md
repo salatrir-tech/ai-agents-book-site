@@ -12,6 +12,29 @@ permalink: "/chapter-2.html"
 <p class="lead">امتلاك وكيل قادر على استخدام الأدوات لا يعني أن العمل أصبح مُدارًا. السؤال هنا: كيف تحوّل رغبة عامة إلى نتيجة يمكن فحصها، وكيف تمنح الوكيل مساحة عمل كافية من دون أن تترك له قرارات لم تفوضها؟</p>
 
 <figure>
+<svg viewBox="0 0 760 170" role="img" aria-label="العناصر الأربعة لأي مهمة موكلة" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
+<rect x="22" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="107" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">الناتج</text>
+<text x="107" y="92" text-anchor="middle" fill="#5b6773" font-size="12">ما تستلمه فعلاً</text>
+<path d="M196 82H212" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
+<rect x="212" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="297" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">النطاق</text>
+<text x="297" y="92" text-anchor="middle" fill="#5b6773" font-size="12">ما يدخل وما لا يدخل</text>
+<path d="M386 82H402" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
+<rect x="402" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="487" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">معايير القبول</text>
+<text x="487" y="92" text-anchor="middle" fill="#5b6773" font-size="12">كيف نحكم على الناتج</text>
+<path d="M576 82H592" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
+<rect x="592" y="34" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="677" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">حدود التنفيذ</text>
+<text x="677" y="92" text-anchor="middle" fill="#5b6773" font-size="12">ما يُسمح به من أدوات</text>
+<defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#8aa4b8"/></marker></defs>
+</g></svg>
+<figcaption>مرسوم لهذا الموقع: العناصر الأربعة التي يحوّل بها الفصل 2 الهدف إلى مهمة قابلة للتسليم.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 300" role="img" aria-label="عناصر تحويل الهدف إلى تفويض قابل للاختبار" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="14">
 <rect x="560" y="30" width="170" height="200" rx="10" fill="#eef5f9" stroke="#0d3b66" stroke-width="2"/>
