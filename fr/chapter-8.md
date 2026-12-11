@@ -12,6 +12,25 @@ permalink: "/fr/chapter-8.html"
 <p class="lead">Une opportunité ne commence pas par « quel agent puis-je construire ? » mais par une question plus précise : quel problème coûteux ou répété une personne précise veut-elle résoudre, et paiera-t-elle pour un meilleur résultat ?</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Quatre formes de travail commercial" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Service délimité</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">un client ou quelques-uns</text>
+<rect x="200" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Agence</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">plusieurs clients, une spécialité</text>
+<rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Produit numérique</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">diffusion et confiance</text>
+<rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Logiciel en service</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">un système, plusieurs usagers</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : les quatre formes que le chapitre 8 compare selon la répétition du problème et le besoin de personnalisation.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="De la découverte du problème au calcul économique" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
 <rect x="14" y="26" width="146" height="64" rx="8" fill="#0d3b66"/><text x="87" y="52" text-anchor="middle" fill="#fff" font-weight="700">Un problème précis</text><text x="87" y="72" text-anchor="middle" fill="#dbe7f0" font-size="11">qui le subit, qui paie</text>
