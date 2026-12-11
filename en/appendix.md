@@ -12,6 +12,22 @@ permalink: "/en/appendix.html"
 <p class="lead">The appendix is the part you use rather than only read: fifteen templates you can copy, role structures, permission matrices, a dashboard, checklists and a stop protocol. All of it is a starting point to adapt, not a ready-made recipe.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="How to use any template in the appendix" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Adapt the fields</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">delete what you do not need</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Test on sample data</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">before any real account</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Set permissions</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">in the platform, not the text</text>
+</g></svg>
+<figcaption>Drawn for this site: the three steps the appendix requires before any template is used.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="The contents of the practical appendix" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="30" y="24" width="170" height="120" rx="10" fill="#0d3b66"/>
