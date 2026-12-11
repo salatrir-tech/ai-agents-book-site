@@ -12,6 +12,53 @@ permalink: "/chapter-3.html"
 <p class="lead">لا تبدأ بتكوين فريق رقمي لأن لديك أدوات كثيرة، بل من العمل الذي يتكرر والنتيجة التي تريدها، ثم عيّن الدور الذي يملك كل خطوة: من يستقبل الطلب، ومن يجهّز المعلومات، ومن ينتج، ومن يراجع، ومن يملك الاعتماد أو الإيقاف.</p>
 
 <figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="أربع علامات في مصفوفة المسؤولية" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">المنفّذ</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">من يقوم بالعمل</text>
+<rect x="200" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">المعتمِد الأخير</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">واحد فقط لكل مخرج</text>
+<rect x="390" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">المستشار</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">يُسأل قبل القرار</text>
+<rect x="580" y="28" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">المُبلَّغ</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">يعرف بعد التنفيذ</text>
+</g></svg>
+<figcaption>مرسوم لهذا الموقع: العلامات الأربع التي يستخدمها الفصل 3 في مصفوفة المسؤولية.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 262" role="img" aria-label="حقول بطاقة الدور قبل بناء أي وكيل" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">الغرض</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ما المشكلة</text>
+<rect x="200" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">المدخلات</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ومن أين</text>
+<rect x="390" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">المخرجات</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">وشكلها</text>
+<rect x="580" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">معيار القبول</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">كيف نحكم</text>
+<rect x="10" y="142" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">الصلاحيات</text>
+<text x="95" y="196" text-anchor="middle" fill="#5b6773" font-size="11">ما يُسمح</text>
+<rect x="200" y="142" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">الممنوع</text>
+<text x="285" y="196" text-anchor="middle" fill="#5b6773" font-size="11">ما لا يُسمح</text>
+<rect x="390" y="142" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="475" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">التصعيد</text>
+<text x="475" y="196" text-anchor="middle" fill="#5b6773" font-size="11">متى يتوقف</text>
+</g></svg>
+<figcaption>مرسوم لهذا الموقع: بطاقة الدور كما يقترحها الفصل 3، تُكتب قبل بناء الوكيل.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 340" role="img" aria-label="هيكل الفريق الرقمي وعلاقات التسليم" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="13">
 <rect x="285" y="18" width="190" height="52" rx="9" fill="#0d3b66"/><text x="380" y="50" text-anchor="middle" fill="#fff" font-weight="700">المالك البشري</text>
