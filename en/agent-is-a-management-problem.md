@@ -2,8 +2,8 @@
 layout: "article"
 lang: "en"
 slug: "agent-is-a-management-problem"
-title: Why an AI agent is a management problem, not a prompting problem
-desc: The difference between asking a model for text and directing an agent that acts: goals, limits, review gates, and the questions a manager has to answer before anything runs.
+title: "Why an AI agent is a management problem, not a prompting problem"
+desc: "The difference between asking a model for text and directing an agent that acts: goals, limits, review gates, and the questions a manager has to answer before anything runs."
 og: "/og-default.png"
 permalink: "/en/agent-is-a-management-problem.html"
 ---
