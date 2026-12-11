@@ -11,6 +11,38 @@ permalink: "/es/chapter-5.html"
 
 <p class="lead">Antes de elegir un nombre de una lista, decide qué estás construyendo. Un modelo de lenguaje es la parte que entiende la entrada y produce texto o una salida estructurada. Una interfaz de chat permite que una persona hable con él directamente. A un agente se le da una meta y unas herramientas que puede pedir usar, puede decidir qué herramienta necesita y repetir pasos hasta llegar a un resultado o a una condición de parada, y la ejecución real de la herramienta sigue siendo responsabilidad del sistema que conecta el modelo con ella.</p>
 
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Tres familias de herramientas" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Asistentes y API</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">lo más rápido para probar</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Plataformas visuales</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">conectan servicios existentes</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Marcos de código</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">más control, más mantenimiento</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: las tres familias que compara el capítulo 5.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Tres unidades que no deben mezclarse al comparar costes" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Lo que cuenta la plataforma</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ejecuciones o créditos</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Lo que cuenta el proveedor</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">llamadas al modelo</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">El tiempo de revisión</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">a menudo la partida mayor</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: las tres unidades que el capítulo 5 separa antes de comparar costes.</figcaption>
+</figure>
+
 ## Modelo, chat, agente, flujo de trabajo
 
 Un flujo de trabajo es una secuencia de pasos que el sistema ejecuta en un orden o con reglas fijadas de antemano. Puede contener un paso de IA, y ese paso no convierte todo el flujo en un agente. En un pedido hipotético de una tienda, la llegada de un pedido puede disparar su registro, el envío de una confirmación y la creación de una tarea de embalaje; el camino se conoce y no necesita ningún modelo para decidir el paso siguiente. Un agente de atención al cliente, en cambio, puede necesitar leer un mensaje ambiguo, buscar el número de pedido y después elegir la herramienta de consulta adecuada, y esa parte contiene una decisión durante la ejecución.
