@@ -12,6 +12,25 @@ permalink: "/de/chapter-6.html"
 <p class="lead">Wie kommt die Aufgabe eines Agenten aus dem Gespräch in E-Mail, Tabelle oder Kundensystem, und wie kommt das Ergebnis zur richtigen Person zurück? Die Verbindung zu Anwendungen macht Handlungen möglich, aber eine Verbindung allein entscheidet nicht, was getan werden soll.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Die vier Teile jeder Verbindung zwischen Agent und System" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">API</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">liest und schreibt</text>
+<rect x="200" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Webhook</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Hinweis auf ein Ereignis</text>
+<rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">OAuth</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">begrenzte Delegation</text>
+<rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">MCP</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Standard für Werkzeuge</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die vier Teile, die Kapitel 6 vor dem Anbinden eines Systems trennt.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 320" role="img" aria-label="Der Weg der Verbindung eines Agenten mit einem Ladensystem" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
 <rect x="24" y="30" width="140" height="58" rx="8" fill="#0d3b66"/><text x="94" y="55" text-anchor="middle" fill="#fff" font-weight="700">Ereignis</text><text x="94" y="74" text-anchor="middle" fill="#dbe7f0" font-size="11.5">Webhook oder Abfrage</text>
