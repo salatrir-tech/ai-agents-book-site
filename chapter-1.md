@@ -12,6 +12,28 @@ permalink: "/chapter-1.html"
 <p class="lead">المهمة الرقمية قد تُنجز بمحادثة واحدة، أو بسير عمل آلي ثابت، أو بوكيل يختار خطواته وأدواته أثناء التنفيذ. والاختيار الصحيح يبدأ من طبيعة المهمة، لا من جاذبية اسم «الوكيل».</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="خمسة مستويات للاستقلالية" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="-5" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="64" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">يقترح</text>
+<text x="64" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ولا ينفّذ</text>
+<rect x="153" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="222" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">يهيّئ</text>
+<text x="222" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ويراجع</text>
+<rect x="311" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">ينفّذ بحدود</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">بعد فحص</text>
+<rect x="469" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="538" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">يختار الخطوات</text>
+<text x="538" y="82" text-anchor="middle" fill="#5b6773" font-size="11">داخل حدود</text>
+<rect x="627" y="28" width="138" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="696" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">تفويض أوسع</text>
+<text x="696" y="82" text-anchor="middle" fill="#5b6773" font-size="11">بإشراف</text>
+</g></svg>
+<figcaption>مرسوم لهذا الموقع: سلّم الاستقلالية الخمسة الذي يعرضه الفصل 1.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="مكوّنات الوكيل ودورة عمله" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="14">
 <rect x="500" y="30" width="230" height="70" rx="9" fill="#eef5f9" stroke="#0d3b66"/><text x="615" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700">النموذج</text><text x="615" y="80" text-anchor="middle" fill="#5b6773" font-size="12">يفسّر ويقترح ويصوغ</text>
