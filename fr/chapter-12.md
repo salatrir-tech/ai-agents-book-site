@@ -12,6 +12,22 @@ permalink: "/fr/chapter-12.html"
 <p class="lead">Les modèles et les outils changent vite, mais un responsable doit suivre les capacités qui changent réellement la façon dont le travail se fait, pas les noms des produits. Une nouvelle fonctionnalité ne suffit pas, à elle seule, à déplacer un processus de travail vers elle.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Trois choses que le progrès technique n’apporte pas" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Vérifier les droits</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ce que l’agent peut faire</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Vérifier les sources</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ce sur quoi il s’appuie</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Porter la décision</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">qui approuve et répond</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : ce qui reste à la personne, quel que soit le modèle, comme le dit le chapitre 12.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 320" role="img" aria-label="Le plan d'apprentissage d'un mois" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="14" y="24" width="176" height="96" rx="8" fill="#0d3b66"/><text x="102" y="50" text-anchor="middle" fill="#fff" font-weight="700">Semaine 1</text><text x="102" y="72" text-anchor="middle" fill="#dbe7f0" font-size="11">choisir une tâche répétée</text><text x="102" y="90" text-anchor="middle" fill="#dbe7f0" font-size="11">écrire comment elle se fait</text><text x="102" y="108" text-anchor="middle" fill="#dbe7f0" font-size="11">aujourd'hui</text>
