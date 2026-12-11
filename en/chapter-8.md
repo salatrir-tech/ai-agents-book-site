@@ -12,6 +12,25 @@ permalink: "/en/chapter-8.html"
 <p class="lead">A business opportunity does not start from the question "which agent can I build?" It starts from a sharper one: what costly or repeated problem does a specific person want solved, and will they pay for a better result?</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Four shapes of commercial work" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Scoped service</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">one client or a few</text>
+<rect x="200" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Agency</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">several clients, a specialism</text>
+<rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Digital product</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">distribution and trust</text>
+<rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Software as a service</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">one system, many users</text>
+</g></svg>
+<figcaption>Drawn for this site: the four shapes chapter 8 compares by how the problem repeats and how much customisation it needs.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="From finding the problem to working out the economics" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
 <rect x="14" y="26" width="146" height="64" rx="8" fill="#0d3b66"/><text x="87" y="52" text-anchor="middle" fill="#fff" font-weight="700">A specific problem</text><text x="87" y="72" text-anchor="middle" fill="#dbe7f0" font-size="11">who suffers it, who pays</text>
