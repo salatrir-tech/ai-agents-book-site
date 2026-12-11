@@ -22,10 +22,10 @@ permalink: "/de/chapter-10.html"
 <text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">echte Fälle und Kriterien</text>
 <rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
 <text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Fairer Vergleich</text>
-<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">gleiche Schwierigkeit, gleiche Bedingungen</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">gleiche Bedingungen</text>
 <rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
 <text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Entscheidung</text>
-<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">verbessern, erweitern oder stoppen</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">verbessern oder stoppen</text>
 </g></svg>
 <figcaption>Für diese Website gezeichnet: der Weg, der in Kapitel 10 die Messung an eine Entscheidung bindet.</figcaption>
 </figure>
