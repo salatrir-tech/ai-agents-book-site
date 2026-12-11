@@ -12,6 +12,31 @@ permalink: "/en/chapter-7.html"
 <p class="lead">Having several agents does not make a company that runs itself. What makes a model manageable is that every role knows what it receives, what it hands on, what it is allowed to do, and when it stops and asks for a decision.</p>
 
 <figure>
+<svg viewBox="0 0 760 254" role="img" aria-label="The six task states" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="105" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="190" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">New</text>
+<text x="190" y="82" text-anchor="middle" fill="#5b6773" font-size="11">not started</text>
+<rect x="295" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">In progress</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">someone owns it</text>
+<rect x="485" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="570" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Waiting for info</text>
+<text x="570" y="82" text-anchor="middle" fill="#5b6773" font-size="11">one question</text>
+<rect x="105" y="138" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="190" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Waiting for review</text>
+<text x="190" y="192" text-anchor="middle" fill="#5b6773" font-size="11">a decision needed</text>
+<rect x="295" y="138" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Complete</text>
+<text x="380" y="192" text-anchor="middle" fill="#5b6773" font-size="11">against a criterion</text>
+<rect x="485" y="138" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="570" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Cannot be done</text>
+<text x="570" y="192" text-anchor="middle" fill="#5b6773" font-size="11">with a reason</text>
+</g></svg>
+<figcaption>Drawn for this site: the six task states chapter 7 makes visible to every role.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="The work cycle from a question to follow-up" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
 <rect x="18" y="30" width="130" height="56" rx="8" fill="#0d3b66"/><text x="83" y="54" text-anchor="middle" fill="#fff" font-weight="700">Message or order</text><text x="83" y="72" text-anchor="middle" fill="#dbe7f0" font-size="11">from the site or email</text>
