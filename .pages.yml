@@ -47,3 +47,25 @@ content:
           multiple: true
           values: [ar, en, fr, es, de]
       - { name: body, label: Article text, type: rich-text }
+
+  - name: articles_ar
+    label: Articles - العربية
+    type: collection
+    path: "."
+    filename:
+      template: "{fields.slug}.md"
+    view:
+      fields: [title, slug]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: slug, label: File name (no .md), type: string, required: true }
+      - { name: lang, label: Language, type: string, default: ar }
+      - { name: desc, label: Meta description, type: text }
+      - { name: og, label: Share image, type: image }
+      - name: available
+        label: Languages this article exists in
+        type: select
+        options:
+          multiple: true
+          values: [ar, en, fr, es, de]
+      - { name: body, label: Article text, type: rich-text }
