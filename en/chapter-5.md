@@ -11,6 +11,38 @@ permalink: "/en/chapter-5.html"
 
 <p class="lead">Before choosing a name from a list, decide what you are building. A language model is the part that understands input and produces text or structured output. A chat interface lets a person talk to it directly. An agent is given a goal and tools it may ask to use, may decide which tool it needs and repeat steps until it reaches a result or a stop condition, and the actual running of the tool stays the responsibility of the system that connects the model to it.</p>
 
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Three families of tools" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Assistants and APIs</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">fastest to test</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Visual platforms</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">connect existing services</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Code frameworks</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">more control, more upkeep</text>
+</g></svg>
+<figcaption>Drawn for this site: the three families chapter 5 compares.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Three units that must not be mixed in a cost comparison" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">What the platform counts</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">runs or credits</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">What the provider counts</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">model calls</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Review time</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">often the largest line</text>
+</g></svg>
+<figcaption>Drawn for this site: the three units chapter 5 separates before comparing cost.</figcaption>
+</figure>
+
 ## Model, chat, agent, workflow
 
 A workflow is a sequence of steps the system runs in an order or by rules fixed in advance. It may contain an AI step, and that step does not turn the whole flow into an agent. In a hypothetical shop order, the arrival of an order may trigger recording it, sending a confirmation and creating a packing task; the path is known and needs no model to decide the next step. A customer service agent, by contrast, may need to read an ambiguous message, search for the order number and then choose the right lookup tool, and that part contains a decision during execution.
