@@ -12,6 +12,22 @@ permalink: "/es/chapter-12.html"
 <p class="lead">Los modelos y las herramientas cambian rápido, pero quien dirige debería seguir las capacidades que cambian de verdad cómo funciona el trabajo, no los nombres de producto. Una función nueva no es motivo suficiente para trasladar un proceso de trabajo a ella.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Tres cosas que el progreso técnico no da" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Comprobar permisos</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">qué puede hacer el agente</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Comprobar fuentes</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">en qué se apoya</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Cargar con la decisión</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">quién aprueba y responde</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: lo que sigue siendo de la persona por bueno que sea el modelo, como dice el capítulo 12.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 300" role="img" aria-label="Un plan de aprendizaje de cuatro semanas" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="30" y="26" width="150" height="120" rx="10" fill="#0d3b66"/>
