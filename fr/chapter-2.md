@@ -12,6 +12,22 @@ permalink: "/fr/chapter-2.html"
 <p class="lead">« Améliorer le service client » décrit un souhait. Cela ne nomme aucun travail que l'on puisse confier ou juger. Un agent y lit l'écriture de réponses plus rapides, un autre l'analyse des réclamations, un troisième la modification de la réponse automatique, et il n'existe aucun test commun pour savoir si la tâche est finie.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Trois classes de décision quand l’information est floue" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Continuer</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">l’information suffit</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Demander</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">la lacune peut être comblée</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Arrêter et escalader</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">un droit, de l’argent, un client</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : les trois classes de décision que le chapitre 2 définit face à l’ambiguïté.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 170" role="img" aria-label="Les quatre éléments de toute tâche déléguée" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
 <rect x="22" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
