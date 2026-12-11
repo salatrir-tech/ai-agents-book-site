@@ -12,6 +12,31 @@ permalink: "/fr/chapter-7.html"
 <p class="lead">Avoir plusieurs agents ne crée pas une entreprise qui tourne toute seule. Ce qui rend un modèle gérable, c'est que chaque rôle sait ce qu'il reçoit, ce qu'il transmet, ce qu'il a le droit de faire, et quand il s'arrête pour demander une décision.</p>
 
 <figure>
+<svg viewBox="0 0 760 254" role="img" aria-label="Les six états d’une tâche" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="105" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="190" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Nouvelle</text>
+<text x="190" y="82" text-anchor="middle" fill="#5b6773" font-size="11">pas commencée</text>
+<rect x="295" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">En cours</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">quelqu’un la porte</text>
+<rect x="485" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="570" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Attente d’info</text>
+<text x="570" y="82" text-anchor="middle" fill="#5b6773" font-size="11">une question</text>
+<rect x="105" y="138" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="190" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Attente de revue</text>
+<text x="190" y="192" text-anchor="middle" fill="#5b6773" font-size="11">décision requise</text>
+<rect x="295" y="138" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Terminée</text>
+<text x="380" y="192" text-anchor="middle" fill="#5b6773" font-size="11">selon un critère</text>
+<rect x="485" y="138" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="570" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Impossible</text>
+<text x="570" y="192" text-anchor="middle" fill="#5b6773" font-size="11">avec une raison</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : les six états de tâche que le chapitre 7 rend visibles à chaque rôle.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="Le cycle de travail, de la question au suivi" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
 <rect x="18" y="30" width="130" height="56" rx="8" fill="#0d3b66"/><text x="83" y="54" text-anchor="middle" fill="#fff" font-weight="700">Message ou commande</text><text x="83" y="72" text-anchor="middle" fill="#dbe7f0" font-size="11">du site ou de l'e-mail</text>
