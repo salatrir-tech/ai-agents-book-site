@@ -12,6 +12,25 @@ permalink: "/de/chapter-8.html"
 <p class="lead">Eine Geschäftschance beginnt nicht mit der Frage "Welchen Agenten kann ich bauen?". Sie beginnt mit einer schärferen: Welches teure oder wiederkehrende Problem will eine bestimmte Person gelöst haben, und wird sie für ein besseres Ergebnis zahlen?</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Vier Formen kommerzieller Arbeit" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Abgegrenzter Dienst</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ein Kunde oder wenige</text>
+<rect x="200" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Agentur</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">mehrere Kunden, Spezialisierung</text>
+<rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Digitales Produkt</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Verbreitung und Vertrauen</text>
+<rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Software as a Service</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ein System, viele Nutzer</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die vier Formen, die Kapitel 8 nach Wiederholung des Problems und Anpassungsbedarf vergleicht.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="Vom Finden des Problems zur Wirtschaftlichkeitsrechnung" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
 <rect x="14" y="26" width="146" height="64" rx="8" fill="#0d3b66"/><text x="87" y="52" text-anchor="middle" fill="#fff" font-weight="700">Ein klares Problem</text><text x="87" y="72" text-anchor="middle" fill="#dbe7f0" font-size="11">wer leidet, wer zahlt</text>
