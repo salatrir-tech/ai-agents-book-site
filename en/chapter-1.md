@@ -12,6 +12,28 @@ permalink: "/en/chapter-1.html"
 <p class="lead">A digital task can be done in a single conversation, by a fixed automated workflow, or by an agent that picks its steps and tools while it runs. The right choice starts from the nature of the task, not from how appealing the word "agent" sounds.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Five levels of independence" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="-5" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="64" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Suggests</text>
+<text x="64" y="82" text-anchor="middle" fill="#5b6773" font-size="11">no execution</text>
+<rect x="153" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="222" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Prepares</text>
+<text x="222" y="82" text-anchor="middle" fill="#5b6773" font-size="11">then review</text>
+<rect x="311" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Limited action</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">after a check</text>
+<rect x="469" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="538" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Chooses steps</text>
+<text x="538" y="82" text-anchor="middle" fill="#5b6773" font-size="11">within limits</text>
+<rect x="627" y="28" width="138" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="696" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Wider delegation</text>
+<text x="696" y="82" text-anchor="middle" fill="#5b6773" font-size="11">with supervision</text>
+</g></svg>
+<figcaption>Drawn for this site: the five-level ladder of independence chapter 1 sets out.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="The parts of an agent and the loop it runs" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
 <rect x="30" y="30" width="230" height="70" rx="9" fill="#eef5f9" stroke="#0d3b66"/><text x="145" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700">Model</text><text x="145" y="80" text-anchor="middle" fill="#5b6773" font-size="12">reads, suggests, drafts</text>
