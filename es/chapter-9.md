@@ -12,6 +12,22 @@ permalink: "/es/chapter-9.html"
 <p class="lead">Un agente puede terminar una tarea correctamente y aun así causar un problema, porque tenía más acceso del necesario, trató un texto hostil como instrucción o nadie revisó una acción que no se puede deshacer. La seguridad empieza por cómo se diseña la tarea y por dónde están sus límites.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Tres listas antes y después de cualquier ejecución" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Antes</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">datos, permisos, claves</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Durante</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">herramientas, fuentes, paradas</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Después</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">efecto, registro, limpieza</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: las tres listas que reúne el capítulo 9.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 340" role="img" aria-label="Los pasos para responder a un incidente" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="14" y="24" width="118" height="58" rx="8" fill="#8c1c2b"/><text x="73" y="48" text-anchor="middle" fill="#fff" font-weight="700">1. Parar el daño</text><text x="73" y="66" text-anchor="middle" fill="#f6dfe2" font-size="10.5">sin borrar pruebas</text>
