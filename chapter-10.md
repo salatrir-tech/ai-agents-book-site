@@ -12,6 +12,25 @@ permalink: "/chapter-10.html"
 <p class="lead">لا تكفي إجابة مثل «يبدو أسرع» أو «أعجبني الناتج». القياس هنا أداة لاتخاذ قرار: تحسين الوكيل أو الإبقاء عليه أو تقليص دوره أو إيقافه.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="من الأساس إلى القرار" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">خط الأساس</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">كيف يعمل العمل اليوم</text>
+<rect x="200" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">مجموعة التقييم</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">حالات حقيقية ومعايير</text>
+<rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">مقارنة عادلة</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">نفس الصعوبة والظروف</text>
+<rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">قرار</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">تحسين أو توسيع أو وقف</text>
+</g></svg>
+<figcaption>مرسوم لهذا الموقع: المسار الذي يربط القياس بالقرار في الفصل 10.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 340" role="img" aria-label="لوحة مؤشرات فريق صغير" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="12">
 <rect x="30" y="26" width="220" height="120" rx="10" fill="#0d3b66"/>
