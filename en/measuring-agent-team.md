@@ -2,8 +2,8 @@
 layout: "article"
 lang: "en"
 slug: "measuring-agent-team"
-title: How to tell whether your AI agent team is actually working
-desc: Four measurements that separate a real agent operation from an expensive demo: accuracy on a fixed sample, time per task, cost per task, and rework rate.
+title: "How to tell whether your AI agent team is actually working"
+desc: "Four measurements that separate a real agent operation from an expensive demo: accuracy on a fixed sample, time per task, cost per task, and rework rate."
 og: "/og-default.png"
 permalink: "/en/measuring-agent-team.html"
 ---
