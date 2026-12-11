@@ -1,6 +1,11 @@
+{% assign plang = page.lang | default: "ar" %}
 {% assign S = site.data.strings[page.lang] %}
 <div class="buy">
+<div class="buy-flex">
+<img class="cover" src="{% if plang == 'ar' %}https://pe56d.s3.amazonaws.com/o_1k9d9et5brev1arj1i3cad91vaq1f.jpg{% else %}https://storymint.xyz/covers/ai-agents-en.jpg{% endif %}" alt="{% if plang == 'ar' %}غلاف كتاب كيف أدير وكلاء الذكاء الاصطناعي؟{% else %}Cover of the book How Do I Manage AI Agents?{% endif %}" width="150" height="212" loading="lazy">
+<div>
 <h2>{{ S.buy_heading }}</h2>
 <p>{{ S.buy_body }}</p>
 <a class="btn" href="{{ site.data.site.buy }}" rel="noopener">{{ S.buy_btn }}</a>
+</div></div>
 </div>
