@@ -2,7 +2,7 @@
 {% assign plang = page.lang | default: "ar" %}
 <nav class="langsw" aria-label="Language">
 {% if page.slug %}
-{% for lc in langs %}{% if lc.prefix == "" %}{% assign hp = page.slug | prepend: "/" | append: ".html" %}{% else %}{% assign hp = page.slug | prepend: "/" | prepend: lc.prefix | append: ".html" %}{% endif %}{% assign hit = site.pages | where: "url", hp | first %}{% if hit %}
+{% for lc in langs %}{% if lc.prefix == "" %}{% assign hp = "/" | append: page.slug | append: ".html" %}{% else %}{% assign hp = "/" | append: lc.prefix | append: "/" | append: page.slug | append: ".html" %}{% endif %}{% assign hit = site.pages | where: "url", hp | first %}{% if hit %}
 <a href="{{ hp }}" hreflang="{{ lc.code }}"{% if lc.code == plang %} class="on"{% endif %}>{{ lc.label }}</a>
 {% endif %}{% endfor %}
 {% else %}
