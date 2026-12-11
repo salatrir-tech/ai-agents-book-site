@@ -12,6 +12,22 @@ permalink: "/de/chapter-11.html"
 <p class="lead">Wie kommt man von der Idee "wir nutzen KI" zu einem kleinen Team, das bestimmte Arbeit tut, mit kontrollierten Rechten, dessen Nutzen messbar ist oder das man anhalten kann? Das Kapitel baut ein vollständiges Betriebsmodell für ein erfundenes Unternehmen.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Der Plan über 30, 60 und 90 Tage" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">1–30</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Basis, Anweisungen, Tests</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">31–60</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Betrieb mit Prüfung</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">61–90</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">erweitern oder stoppen</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die Stufen des Plans, den Kapitel 11 baut.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 340" role="img" aria-label="Der Arbeitsablauf im praktischen Projekt" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="12" y="26" width="136" height="60" rx="8" fill="#0d3b66"/><text x="80" y="52" text-anchor="middle" fill="#fff" font-weight="700">Support-Nachricht</text><text x="80" y="72" text-anchor="middle" fill="#dbe7f0" font-size="10.5">das Eintreffen</text>
