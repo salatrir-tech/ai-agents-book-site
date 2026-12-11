@@ -58,3 +58,4 @@ figure.fig figcaption{font-size:.85rem;color:#5b6773;margin-top:.35rem}
 .buy-flex{display:flex;gap:1.2rem;align-items:flex-start;flex-wrap:wrap}
 .buy-flex .cover{width:150px;height:auto;border-radius:.5rem;flex:0 0 auto;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 @media(max-width:520px){.buy-flex .cover{width:96px}.cover-thumb{height:28px}}
+@media(max-width:520px){.bar{gap:.3rem;padding:.5rem 0}.brand{font-size:1.02rem}.cover-thumb{height:26px;margin-inline-end:.4rem}.buy-flex .cover{width:96px}nav{gap:.1rem .65rem}nav a{font-size:.9rem;padding:.15rem 0}}
