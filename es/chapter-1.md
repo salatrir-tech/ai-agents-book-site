@@ -12,6 +12,28 @@ permalink: "/es/chapter-1.html"
 <p class="lead">Una tarea digital se puede hacer en una sola conversación, con un flujo de trabajo automatizado y fijo, o con un agente que elige sus pasos y sus herramientas mientras avanza. La elección correcta parte de la naturaleza de la tarea, no de lo atractiva que suene la palabra "agente".</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Cinco niveles de independencia" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="-5" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="64" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Sugiere</text>
+<text x="64" y="82" text-anchor="middle" fill="#5b6773" font-size="11">sin ejecutar</text>
+<rect x="153" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="222" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Prepara</text>
+<text x="222" y="82" text-anchor="middle" fill="#5b6773" font-size="11">y se revisa</text>
+<rect x="311" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Acción limitada</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">tras comprobar</text>
+<rect x="469" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="538" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Elige pasos</text>
+<text x="538" y="82" text-anchor="middle" fill="#5b6773" font-size="11">dentro de límites</text>
+<rect x="627" y="28" width="138" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="696" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Delegación amplia</text>
+<text x="696" y="82" text-anchor="middle" fill="#5b6773" font-size="11">con supervisión</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: la escalera de cinco niveles de independencia del capítulo 1.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="Las piezas de un agente y el ciclo que ejecuta" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
 <rect x="30" y="30" width="230" height="70" rx="9" fill="#eef5f9" stroke="#0d3b66"/><text x="145" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700">Modelo</text><text x="145" y="80" text-anchor="middle" fill="#5b6773" font-size="12">lee, sugiere, redacta</text>
