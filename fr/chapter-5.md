@@ -11,6 +11,38 @@ permalink: "/fr/chapter-5.html"
 
 <p class="lead">Avant de choisir un nom dans une liste, décidez ce que vous construisez. Un modèle de langage est la partie qui comprend l'entrée et produit du texte ou une sortie structurée. Une interface de conversation permet à une personne de lui parler directement. Un agent reçoit un objectif et des outils qu'il peut demander à utiliser, peut décider de l'outil dont il a besoin et répéter des étapes jusqu'à un résultat ou une condition d'arrêt, et l'exécution réelle de l'outil reste la responsabilité du système qui relie le modèle à cet outil.</p>
 
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Trois familles d’outils" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Assistants et API</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">les plus rapides à tester</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Plateformes visuelles</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">relient des services existants</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Frameworks de code</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">plus de contrôle, plus d’entretien</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : les trois familles que compare le chapitre 5.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Trois unités à ne pas mélanger dans un calcul de coût" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Ce que compte la plateforme</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">exécutions ou crédits</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Ce que compte le fournisseur</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">appels au modèle</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Le temps de revue</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">souvent le plus gros poste</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : les trois unités que le chapitre 5 sépare avant de comparer les coûts.</figcaption>
+</figure>
+
 ## Modèle, conversation, agent, flux de travail
 
 Un flux de travail est une suite d'étapes que le système exécute dans un ordre ou selon des règles fixées d'avance. Il peut contenir une étape d'IA, et cette étape ne transforme pas tout le flux en agent. Dans une commande de boutique hypothétique, l'arrivée d'une commande peut déclencher son enregistrement, l'envoi d'une confirmation et la création d'une tâche de préparation ; le chemin est connu et ne demande aucun modèle pour décider de l'étape suivante. Un agent de service client, à l'inverse, peut devoir lire un message ambigu, chercher le numéro de commande puis choisir le bon outil de consultation, et cette partie contient une décision pendant l'exécution.
