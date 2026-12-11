@@ -11,6 +11,53 @@ permalink: "/es/chapter-3.html"
 
 <p class="lead">Un rol es un conjunto de resultados repetidos, responsabilidades y permisos atados a una meta. Un agente es una ejecución técnica que usa un modelo, herramientas e instrucciones para sacar adelante parte del trabajo. Así que un rol puede estar en manos de una persona y de un agente a la vez, y una herramienta tradicional puede cumplir parte de un rol sin ser un agente. La confusión que hay que evitar es la de "¿quién responde del resultado?" con "¿qué programa ejecuta el paso?".</p>
 
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Las cuatro marcas de la matriz de responsabilidad" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Ejecuta</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">quien hace el trabajo</text>
+<rect x="200" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Aprueba al final</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">solo uno por salida</text>
+<rect x="390" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Consultado</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">se le pregunta antes</text>
+<rect x="580" y="28" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Informado</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">se le avisa después</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: las cuatro marcas que el capítulo 3 usa en la matriz de responsabilidad.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 262" role="img" aria-label="Los campos de una ficha de rol, antes de construir un agente" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Propósito</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">el problema</text>
+<rect x="200" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Entradas</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">y su fuente</text>
+<rect x="390" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Salidas</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">y su forma</text>
+<rect x="580" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Aceptación</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">cómo se juzga</text>
+<rect x="10" y="142" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Permisos</text>
+<text x="95" y="196" text-anchor="middle" fill="#5b6773" font-size="11">qué se permite</text>
+<rect x="200" y="142" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Prohibido</text>
+<text x="285" y="196" text-anchor="middle" fill="#5b6773" font-size="11">qué no</text>
+<rect x="390" y="142" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="475" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Escalado</text>
+<text x="475" y="196" text-anchor="middle" fill="#5b6773" font-size="11">cuándo se para</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: la ficha de rol que propone el capítulo 3, rellenada antes de construir nada.</figcaption>
+</figure>
+
 ## Dibuja el trabajo antes de los nombres
 
 Empieza por escribir el flujo tal como ocurre hoy. Puede empezar con una pregunta sobre un producto, una nota de un cliente o una cifra de ventas rara. Se reúne el contexto, después se propone una respuesta, una campaña o una tarea operativa, luego alguien responsable revisa el resultado y por último se registra lo que pasó. Esa imagen muestra los puntos de traspaso que merecen organizarse, en lugar de convertir cada actividad en un agente aparte.
