@@ -12,6 +12,31 @@ permalink: "/chapter-7.html"
 <p class="lead">وجود عدة وكلاء لا يصنع شركة تعمل تلقائيًا. ما يصنع نموذجًا قابلًا للإدارة أن يعرف كل دور ما يستلمه، وما يسلّمه، وما يملك صلاحية فعله، ومتى يتوقف ويطلب قرارًا.</p>
 
 <figure>
+<svg viewBox="0 0 760 254" role="img" aria-label="حالات المهمة الست" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="105" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="190" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">جديدة</text>
+<text x="190" y="82" text-anchor="middle" fill="#5b6773" font-size="11">لم تبدأ</text>
+<rect x="295" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">قيد التنفيذ</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">لها مالك</text>
+<rect x="485" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="570" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">بانتظار معلومات</text>
+<text x="570" y="82" text-anchor="middle" fill="#5b6773" font-size="11">سؤال محدد</text>
+<rect x="105" y="138" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="190" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">بانتظار مراجعة</text>
+<text x="190" y="192" text-anchor="middle" fill="#5b6773" font-size="11">قرار مطلوب</text>
+<rect x="295" y="138" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">مكتملة</text>
+<text x="380" y="192" text-anchor="middle" fill="#5b6773" font-size="11">بمعيار قبول</text>
+<rect x="485" y="138" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="570" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">غير قابلة للتنفيذ</text>
+<text x="570" y="192" text-anchor="middle" fill="#5b6773" font-size="11">بسبب مكتوب</text>
+</g></svg>
+<figcaption>مرسوم لهذا الموقع: حالات المهمة الست التي يجعلها الفصل 7 واضحة لكل دور.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="دورة العمل من السؤال إلى المتابعة" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="12.5">
 <rect x="612" y="30" width="130" height="56" rx="8" fill="#0d3b66"/><text x="677" y="54" text-anchor="middle" fill="#fff" font-weight="700">رسالة أو طلب</text><text x="677" y="72" text-anchor="middle" fill="#dbe7f0" font-size="11">من الموقع أو البريد</text>
