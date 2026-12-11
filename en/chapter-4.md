@@ -11,6 +11,47 @@ permalink: "/en/chapter-4.html"
 
 <p class="lead">"Help me with customer service" does not say what the agent does when a complaint arrives, which information it may rely on, or when it answers and when it asks for a person. It may apologise and promise a refund the company never authorised, or guess an arrival date for an order whose data it does not hold.</p>
 
+<figure>
+<svg viewBox="0 0 760 262" role="img" aria-label="The anatomy of useful instructions" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Role</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">a responsibility, not a title</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Goal</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">an observable result</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Context</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">only what is needed</text>
+<rect x="15" y="142" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Inputs and outputs</text>
+<text x="130" y="196" text-anchor="middle" fill="#5b6773" font-size="11">with named fields</text>
+<rect x="265" y="142" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Steps</text>
+<text x="380" y="196" text-anchor="middle" fill="#5b6773" font-size="11">where order matters</text>
+<rect x="515" y="142" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Quality</text>
+<text x="630" y="196" text-anchor="middle" fill="#5b6773" font-size="11">criteria to check</text>
+</g></svg>
+<figcaption>Drawn for this site: the parts chapter 4 uses to make instructions workable and checkable.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Three statements that must not be confused" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">I do not know</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">the limits of my knowledge</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">I did not find it</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">a limited search</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">The source says</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">something reviewable</text>
+</g></svg>
+<figcaption>Drawn for this site: the difference chapter 4 insists on between three similar-sounding statements.</figcaption>
+</figure>
+
 ## From a general sentence to a checkable method
 
 System instructions are the stable rules that guide an agent's behaviour across tasks: its role, the scope of its work and how it handles information. A platform may call them developer instructions or the system message; the idea is the same, rules that sit above the user's request in the conversation.
