@@ -8,6 +8,26 @@ og: "/og-default.png"
 permalink: "/en/measuring-agent-team.html"
 ---
 
+<figure>
+<svg viewBox="0 0 760 178" role="img" aria-label="Four measurements: accuracy on a fixed sample, time per task, cost per task, rework rate" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="30" y="30" width="166" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66" stroke-width="1"/>
+<text x="113" y="66" text-anchor="middle" fill="#0d3b66" font-size="14" font-weight="700">Accuracy</text>
+<text x="113" y="92" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">on a fixed sample</text>
+<rect x="212" y="30" width="166" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="1"/>
+<text x="295" y="66" text-anchor="middle" fill="#0d3b66" font-size="14" font-weight="700">Time</text>
+<text x="295" y="92" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">per task</text>
+<rect x="394" y="30" width="166" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66" stroke-width="1"/>
+<text x="477" y="66" text-anchor="middle" fill="#0d3b66" font-size="14" font-weight="700">Cost</text>
+<text x="477" y="92" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">per task</text>
+<rect x="576" y="30" width="166" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="1"/>
+<text x="659" y="66" text-anchor="middle" fill="#0d3b66" font-size="14" font-weight="700">Rework</text>
+<text x="659" y="92" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">rate</text>
+<text x="380" y="158" text-anchor="middle" fill="#1d7874" font-size="12" font-weight="700">the same four numbers, before and after, on the same sample</text>
+</g></svg>
+<figcaption>Four numbers that show whether the team is working, measured on the same sample before and after.</figcaption>
+</figure>
+
 The most common mistake after a successful agent pilot is to stop measuring. The demo worked, the team is happy, the workflow runs, and nobody can say whether it is better than what came before. A month later the output quality has drifted, and no one can prove it because there is no baseline.
 
 Four numbers prevent that, and none of them require new software.
