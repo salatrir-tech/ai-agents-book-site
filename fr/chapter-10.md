@@ -12,6 +12,25 @@ permalink: "/fr/chapter-10.html"
 <p class="lead">« Ça semble plus rapide » ou « le résultat m'a plu » ne suffisent pas. Mesurer sert ici à prendre une décision : améliorer l'agent, le garder, réduire son rôle, ou l'arrêter.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="De la base de référence à la décision" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Base</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">comment le travail se fait</text>
+<rect x="200" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Jeu de test</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">cas réels et critères</text>
+<rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Comparaison juste</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">même difficulté, mêmes termes</text>
+<rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Décision</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">améliorer, élargir ou arrêter</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : le chemin qui relie la mesure à une décision dans le chapitre 10.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 336" role="img" aria-label="Le chemin de la mesure : du résultat à la décision" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="14" y="22" width="138" height="60" rx="8" fill="#0d3b66"/><text x="83" y="46" text-anchor="middle" fill="#fff" font-weight="700">Résultat observable</text><text x="83" y="66" text-anchor="middle" fill="#dbe7f0" font-size="11">et échec défini</text>
