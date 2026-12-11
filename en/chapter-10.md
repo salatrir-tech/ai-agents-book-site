@@ -12,6 +12,25 @@ permalink: "/en/chapter-10.html"
 <p class="lead">"It feels faster" or "I liked the output" is not enough. Measurement here is a tool for making a decision: improve the agent, keep it, narrow its role, or stop it.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="From a baseline to a decision" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Baseline</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">how the work runs today</text>
+<rect x="200" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Test set</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">real cases and criteria</text>
+<rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Fair comparison</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">same difficulty, same terms</text>
+<rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Decision</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">improve, widen or stop</text>
+</g></svg>
+<figcaption>Drawn for this site: the path that ties measurement to a decision in chapter 10.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 340" role="img" aria-label="A dashboard for a small team" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="30" y="26" width="220" height="120" rx="10" fill="#0d3b66"/>
