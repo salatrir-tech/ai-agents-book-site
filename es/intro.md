@@ -12,6 +12,22 @@ permalink: "/es/intro.html"
 <p class="lead">El libro no empieza con "¿cómo uso la IA?". Empieza con una pregunta más difícil: qué resultado quiero, cuánto de ese trabajo puedo entregar a un sistema y cómo voy a comprobar lo que hizo.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Tres preguntas antes de entregar cualquier trabajo" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Qué resultado quiero</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">y quién lo usa</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Cuánto entrego</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">y qué me queda</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Cómo compruebo</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">lo que hizo</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: las tres preguntas con las que abre la introducción antes de delegar.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 300" role="img" aria-label="Tres niveles: chat, flujo de trabajo, agente" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15">
 <rect x="30" y="40" width="200" height="90" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
