@@ -11,6 +11,38 @@ permalink: "/de/chapter-5.html"
 
 <p class="lead">Bevor du einen Namen aus einer Liste wählst, entscheide, was du baust. Ein Sprachmodell ist der Teil, der Eingaben versteht und Text oder eine strukturierte Ausgabe erzeugt. Eine Chat-Oberfläche lässt einen Menschen direkt mit ihm sprechen. Ein Agent erhält ein Ziel und Werkzeuge, die er zu nutzen bitten kann, kann entscheiden, welches Werkzeug er braucht, und Schritte wiederholen, bis er ein Ergebnis oder eine Stoppbedingung erreicht, und die tatsächliche Ausführung des Werkzeugs bleibt Verantwortung des Systems, das das Modell damit verbindet.</p>
 
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Drei Familien von Werkzeugen" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Assistenten und APIs</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">am schnellsten zu testen</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Visuelle Plattformen</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">verbinden bestehende Dienste</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Code-Frameworks</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">mehr Kontrolle, mehr Pflege</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die drei Familien, die Kapitel 5 vergleicht.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Drei Einheiten, die man bei Kosten nicht mischen darf" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Was die Plattform zählt</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Läufe oder Credits</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Was der Anbieter zählt</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Modellaufrufe</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Prüfzeit</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">oft die größte Position</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die drei Einheiten, die Kapitel 5 vor dem Kostenvergleich trennt.</figcaption>
+</figure>
+
 ## Modell, Chat, Agent, Workflow
 
 Ein Workflow ist eine Folge von Schritten, die das System in einer vorab festgelegten Reihenfolge oder nach festen Regeln ausführt. Er kann einen KI-Schritt enthalten, und dieser Schritt macht den ganzen Ablauf nicht zum Agenten. In einer hypothetischen Ladenbestellung kann der Eingang einer Bestellung das Erfassen, das Senden einer Bestätigung und das Anlegen einer Kommissionieraufgabe auslösen; der Weg ist bekannt und braucht kein Modell, um den nächsten Schritt zu entscheiden. Ein Kundenservice-Agent dagegen muss vielleicht eine unklare Nachricht lesen, nach der Bestellnummer suchen und dann das richtige Nachschlagewerkzeug wählen, und dieser Teil enthält eine Entscheidung während der Ausführung.
