@@ -12,6 +12,31 @@ permalink: "/es/chapter-7.html"
 <p class="lead">Tener varios agentes no hace que una empresa se dirija sola. Lo que hace manejable un modelo es que cada rol sepa qué recibe, qué entrega, qué tiene permitido hacer y cuándo se detiene y pide una decisión.</p>
 
 <figure>
+<svg viewBox="0 0 760 254" role="img" aria-label="Los seis estados de una tarea" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="105" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="190" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Nueva</text>
+<text x="190" y="82" text-anchor="middle" fill="#5b6773" font-size="11">sin empezar</text>
+<rect x="295" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">En curso</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">alguien la lleva</text>
+<rect x="485" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="570" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Falta información</text>
+<text x="570" y="82" text-anchor="middle" fill="#5b6773" font-size="11">una pregunta</text>
+<rect x="105" y="138" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="190" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Espera revisión</text>
+<text x="190" y="192" text-anchor="middle" fill="#5b6773" font-size="11">hace falta decidir</text>
+<rect x="295" y="138" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Completa</text>
+<text x="380" y="192" text-anchor="middle" fill="#5b6773" font-size="11">según un criterio</text>
+<rect x="485" y="138" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="570" y="168" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">No se puede</text>
+<text x="570" y="192" text-anchor="middle" fill="#5b6773" font-size="11">con un motivo</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: los seis estados de tarea que el capítulo 7 hace visibles a cada rol.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="El ciclo de trabajo, de una pregunta al seguimiento" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
 <rect x="18" y="30" width="130" height="56" rx="8" fill="#0d3b66"/><text x="83" y="54" text-anchor="middle" fill="#fff" font-weight="700">Mensaje o pedido</text><text x="83" y="72" text-anchor="middle" fill="#dbe7f0" font-size="11">de la web o el correo</text>
