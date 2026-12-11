@@ -12,6 +12,28 @@ permalink: "/de/chapter-1.html"
 <p class="lead">Eine digitale Aufgabe lässt sich in einem einzigen Gespräch erledigen, durch einen festen automatisierten Workflow oder durch einen Agenten, der seine Schritte und Werkzeuge im Lauf der Ausführung wählt. Die richtige Wahl beginnt bei der Art der Aufgabe, nicht dabei, wie verlockend das Wort "Agent" klingt.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Fünf Stufen der Selbstständigkeit" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="-5" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="64" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Schlägt vor</text>
+<text x="64" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ohne Ausführung</text>
+<rect x="153" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="222" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Bereitet vor</text>
+<text x="222" y="82" text-anchor="middle" fill="#5b6773" font-size="11">dann Prüfung</text>
+<rect x="311" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Begrenzte Aktion</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">nach Kontrolle</text>
+<rect x="469" y="28" width="138" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="538" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Wählt Schritte</text>
+<text x="538" y="82" text-anchor="middle" fill="#5b6773" font-size="11">in Grenzen</text>
+<rect x="627" y="28" width="138" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="696" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Weite Delegation</text>
+<text x="696" y="82" text-anchor="middle" fill="#5b6773" font-size="11">mit Aufsicht</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die fünfstufige Leiter der Selbstständigkeit aus Kapitel 1.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="Die Bestandteile eines Agenten und der Kreislauf" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
 <rect x="30" y="30" width="230" height="70" rx="9" fill="#eef5f9" stroke="#0d3b66"/><text x="145" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700">Modell</text><text x="145" y="80" text-anchor="middle" fill="#5b6773" font-size="12">liest, schlägt vor, entwirft</text>
