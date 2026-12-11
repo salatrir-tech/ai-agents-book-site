@@ -37,7 +37,7 @@ permalink: "/fr/intro.html"
 <rect x="280" y="40" width="200" height="90" rx="10" fill="#eef5f9" stroke="#1d7874"/>
 <text x="380" y="70" text-anchor="middle" fill="#0d3b66" font-weight="700">Flux de travail</text>
 <text x="380" y="95" text-anchor="middle" fill="#33414f">étapes fixées d'avance</text>
-<text x="380" y="115" text-anchor="middle" fill="#5b6773" font-size="13">des règles qui s'exécutent dans l'ordre</text>
+<text x="380" y="115" text-anchor="middle" fill="#5b6773" font-size="13">des règles qui s'enchaînent</text>
 <rect x="530" y="40" width="200" height="90" rx="10" fill="#e6f4f1" stroke="#1d7874" stroke-width="2"/>
 <text x="630" y="70" text-anchor="middle" fill="#0d3b66" font-weight="700">Agent</text>
 <text x="630" y="95" text-anchor="middle" fill="#33414f">choisit outils et étapes</text>
