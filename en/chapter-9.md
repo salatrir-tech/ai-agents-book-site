@@ -12,6 +12,22 @@ permalink: "/en/chapter-9.html"
 <p class="lead">An agent can finish a task correctly and still cause a problem, because it had wider access than it needed, treated hostile text as instructions, or nobody reviewed an action that cannot be undone. Security starts with how the task is designed and where its limits sit.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Three lists before and after any run" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Before the run</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">data, permissions, keys</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">While running</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">tools, sources, stops</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">After the run</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">effect, log, cleanup</text>
+</g></svg>
+<figcaption>Drawn for this site: the three checklists chapter 9 brings together.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 340" role="img" aria-label="The steps of responding to an incident" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="14" y="24" width="118" height="58" rx="8" fill="#8c1c2b"/><text x="73" y="48" text-anchor="middle" fill="#fff" font-weight="700">1. Stop the harm</text><text x="73" y="66" text-anchor="middle" fill="#f6dfe2" font-size="10.5">without deleting evidence</text>
