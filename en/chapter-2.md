@@ -11,6 +11,29 @@ permalink: "/en/chapter-2.html"
 
 <p class="lead">"Improve customer service" describes a wish. It does not name work anyone can hand over or judge. One agent reads it as writing replies faster, another as analysing complaints, a third as changing the automatic reply, and there is no shared test for whether the task is finished.</p>
 
+<figure>
+<svg viewBox="0 0 760 170" role="img" aria-label="The four elements of any delegated task" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
+<rect x="22" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="107" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Output</text>
+<text x="107" y="92" text-anchor="middle" fill="#5b6773" font-size="12">what you actually get</text>
+<path d="M196 82H212" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
+<rect x="212" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="297" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Scope</text>
+<text x="297" y="92" text-anchor="middle" fill="#5b6773" font-size="12">what is in and what is out</text>
+<path d="M386 82H402" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
+<rect x="402" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="487" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Acceptance criteria</text>
+<text x="487" y="92" text-anchor="middle" fill="#5b6773" font-size="12">how the output is judged</text>
+<path d="M576 82H592" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
+<rect x="592" y="34" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="677" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Execution limits</text>
+<text x="677" y="92" text-anchor="middle" fill="#5b6773" font-size="12">which tools are allowed</text>
+<defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#8aa4b8"/></marker></defs>
+</g></svg>
+<figcaption>Drawn for this site: the four elements chapter 2 uses to turn a goal into a deliverable task.</figcaption>
+</figure>
+
 ## Start from the result, not from the order
 
 The chapter turns a goal into four elements: the <strong>output</strong> (what you will actually receive: a list of sorted complaints, a draft reply, a documented update to a customer record), the <strong>scope</strong> (what is inside the task and what is not), the <strong>acceptance criteria</strong> (conditions that can be checked to judge whether the output is usable), and the <strong>limits of execution</strong> (the tools, data and actions that are allowed).
