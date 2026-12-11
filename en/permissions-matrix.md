@@ -8,6 +8,28 @@ og: "/og-default.png"
 permalink: "/en/permissions-matrix.html"
 ---
 
+<figure>
+<svg viewBox="0 0 760 186" role="img" aria-label="A permissions matrix with three columns: allowed without asking, needs approval, and off limits" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="30" y="20" width="220" height="150" rx="10" fill="#e6f4f1" stroke="#1d7874" stroke-width="2"/>
+<text x="140" y="46" text-anchor="middle" fill="#1d7874" font-size="12" font-weight="700">Allowed without asking</text>
+<rect x="270" y="20" width="220" height="150" rx="10" fill="#eef5f9" stroke="#0d3b66" stroke-width="2"/>
+<text x="380" y="46" text-anchor="middle" fill="#0d3b66" font-size="12" font-weight="700">Needs approval</text>
+<rect x="510" y="20" width="220" height="150" rx="10" fill="#fdecec" stroke="#b42318" stroke-width="2"/>
+<text x="620" y="46" text-anchor="middle" fill="#b42318" font-size="12" font-weight="700">Off limits</text>
+<text x="140" y="74" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">read a sheet</text>
+<text x="140" y="96" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">draft a reply</text>
+<text x="140" y="118" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">create a task</text>
+<text x="380" y="74" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">send an email</text>
+<text x="380" y="96" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">change a record</text>
+<text x="380" y="118" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">spend money</text>
+<text x="620" y="74" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">delete data</text>
+<text x="620" y="96" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">share credentials</text>
+<text x="620" y="118" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">sign a contract</text>
+</g></svg>
+<figcaption>One page per agent: what it may do alone, what waits for a person, and what it may never do.</figcaption>
+</figure>
+
 Most agent incidents are not clever attacks. They are ordinary permissions nobody wrote down. An agent with access to a mailbox sends something that should have been a draft. An agent with a database connection updates a column nobody expected it to touch. Nobody decided that; it simply was not forbidden.
 
 A permissions matrix fixes this in one page, and it takes about twenty minutes to fill in.
