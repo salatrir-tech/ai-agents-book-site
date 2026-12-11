@@ -53,3 +53,8 @@ footer a{color:#fff}
 .comments{margin:2rem 0 1rem}
 figure.fig{margin:1.4rem 0}
 figure.fig figcaption{font-size:.85rem;color:#5b6773;margin-top:.35rem}
+
+.cover-thumb{height:34px;width:auto;border-radius:4px;vertical-align:middle;margin-inline-end:.5rem;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.buy-flex{display:flex;gap:1.2rem;align-items:flex-start;flex-wrap:wrap}
+.buy-flex .cover{width:150px;height:auto;border-radius:.5rem;flex:0 0 auto;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+@media(max-width:520px){.buy-flex .cover{width:96px}.cover-thumb{height:28px}}
