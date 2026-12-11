@@ -13,6 +13,14 @@ permalink: "/index.html"
 <div class="note"><strong>الكتاب مدفوع، والملخّصات مجانية.</strong> النسخة الموسّعة ١٧٢ صفحة، بالعربية، بصيغة PDF، بسعر ١٩ دولارًا. الملخّصات هنا تعريفية ولا تغني عن الكتاب، ولا تعيد نشر نصه. <a href="https://payhip.com/b/xb2ly" rel="noopener">صفحة الكتاب على Payhip</a>.</div>
 <h2 id="articles">المقالات</h2>
 <div class="cards">
+{% assign known = "intro,chapter-1,chapter-2,chapter-3,chapter-4,chapter-5,chapter-6,chapter-7,chapter-8,chapter-9,chapter-10,chapter-11,chapter-12,appendix" | split: "," %}
+{% assign plang = page.lang | default: "ar" %}
+{% assign extras = site.pages | where: "lang", plang | where_exp: "p", "p.slug" | sort: "title" %}
+{% for p in extras %}{% unless known contains p.slug %}<a class="card" href="{{ p.url }}" style="text-decoration:none;color:inherit;display:block">
+<h3>{{ p.title }}</h3>
+<p>{{ p.desc }}</p>
+<span style="color:var(--brand2);font-weight:700;font-size:.9rem">{% if plang == "ar" %}اقرأ{% else %}Read{% endif %} &rarr;</span></a>{% endunless %}{% endfor %}
+
 <a class="card" href="/intro.html" style="text-decoration:none;color:inherit;display:block">
 <h3>المقدمة: بداية عصر المدير الجديد</h3>
 <p>الكتاب لا يبدأ بسؤال «كيف أستخدم الذكاء الاصطناعي؟» بل بسؤال أعمق: ما النتيجة التي أريدها، وما مقدار العمل الذي أستطيع إسناده إلى نظام ذكي، وكيف أتحقق…</p>
