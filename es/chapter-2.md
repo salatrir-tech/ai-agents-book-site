@@ -16,19 +16,19 @@ permalink: "/es/chapter-2.html"
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
 <rect x="22" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
 <text x="107" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Salida</text>
-<text x="107" y="92" text-anchor="middle" fill="#5b6773" font-size="12">lo que recibes de verdad</text>
+<text x="107" y="92" text-anchor="middle" fill="#5b6773" font-size="11">lo que recibes</text>
 <path d="M196 82H212" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
 <rect x="212" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
 <text x="297" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Alcance</text>
-<text x="297" y="92" text-anchor="middle" fill="#5b6773" font-size="12">qué entra y qué queda fuera</text>
+<text x="297" y="92" text-anchor="middle" fill="#5b6773" font-size="11">dentro o fuera</text>
 <path d="M386 82H402" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
 <rect x="402" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
 <text x="487" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Criterios de aceptación</text>
-<text x="487" y="92" text-anchor="middle" fill="#5b6773" font-size="12">cómo se juzga la salida</text>
+<text x="487" y="92" text-anchor="middle" fill="#5b6773" font-size="11">cómo se juzga</text>
 <path d="M576 82H592" stroke="#8aa4b8" stroke-width="2" marker-end="url(#a2)"/>
 <rect x="592" y="34" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
 <text x="677" y="66" text-anchor="middle" fill="#0d3b66" font-weight="700">Límites de ejecución</text>
-<text x="677" y="92" text-anchor="middle" fill="#5b6773" font-size="12">qué herramientas se permiten</text>
+<text x="677" y="92" text-anchor="middle" fill="#5b6773" font-size="11">qué se permite</text>
 <defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#8aa4b8"/></marker></defs>
 </g></svg>
 <figcaption>Dibujado para este sitio: los cuatro elementos con los que el capítulo 2 convierte una meta en una tarea entregable.</figcaption>
