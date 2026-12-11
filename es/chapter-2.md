@@ -12,6 +12,22 @@ permalink: "/es/chapter-2.html"
 <p class="lead">"Mejorar la atención al cliente" describe un deseo. No nombra un trabajo que alguien pueda entregar ni juzgar. Un agente lo lee como escribir respuestas más rápido, otro como analizar reclamaciones, otro como cambiar la respuesta automática, y no hay una prueba común de si la tarea está terminada.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Tres clases de decisión cuando la información no está clara" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Continuar</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">la información basta</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Preguntar</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">el hueco se puede rellenar</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Parar y escalar</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">un derecho, dinero, un cliente</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: las tres clases de decisión que el capítulo 2 define ante la ambigüedad.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 170" role="img" aria-label="Los cuatro elementos de cualquier tarea delegada" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
 <rect x="22" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
