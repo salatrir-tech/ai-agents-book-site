@@ -11,6 +11,53 @@ permalink: "/en/chapter-3.html"
 
 <p class="lead">A role is a set of repeated results, responsibilities and permissions tied to one goal. An agent is a technical execution that uses a model, tools and instructions to get some of the work done. So one role may be held by a person and an agent together, and a traditional tool may perform part of a role without being an agent. The confusion to avoid is between "who is accountable for the result?" and "which program runs the step?".</p>
 
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="The four marks of the responsibility matrix" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Doer</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">who does the work</text>
+<rect x="200" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Final approver</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">exactly one per output</text>
+<rect x="390" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Consulted</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">asked before deciding</text>
+<rect x="580" y="28" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Informed</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">told after it happens</text>
+</g></svg>
+<figcaption>Drawn for this site: the four marks chapter 3 uses in the responsibility matrix.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 262" role="img" aria-label="The fields of a role card, written before any agent is built" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Purpose</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">the problem</text>
+<rect x="200" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Inputs</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">and their source</text>
+<rect x="390" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Outputs</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">and their shape</text>
+<rect x="580" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Acceptance</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">how it is judged</text>
+<rect x="10" y="142" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Permissions</text>
+<text x="95" y="196" text-anchor="middle" fill="#5b6773" font-size="11">what is allowed</text>
+<rect x="200" y="142" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Forbidden</text>
+<text x="285" y="196" text-anchor="middle" fill="#5b6773" font-size="11">what is not</text>
+<rect x="390" y="142" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="475" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Escalation</text>
+<text x="475" y="196" text-anchor="middle" fill="#5b6773" font-size="11">when it stops</text>
+</g></svg>
+<figcaption>Drawn for this site: the role card chapter 3 proposes, filled before anything is built.</figcaption>
+</figure>
+
 ## Draw the work before the agent names
 
 Start by writing down the flow as it happens today. It may begin with a product question, a note from a customer, or an unusual sales figure. Context is gathered, then a reply, a campaign or an operational task is proposed, then someone accountable reviews the result, then what happened is recorded. That picture shows the handover points worth organising, instead of turning every activity into a separate agent.
