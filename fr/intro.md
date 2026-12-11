@@ -12,6 +12,22 @@ permalink: "/fr/intro.html"
 <p class="lead">Le livre ne commence pas par « comment utiliser l'IA ? ». Il commence par une question plus difficile : quel résultat je veux, quelle part du travail je peux confier à un système, et comment je vérifierai ce qu'il a fait.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Trois questions avant de déléguer un travail" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Quel résultat je veux</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">et qui l’utilise</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Combien je délègue</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">et ce qui me reste</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Comment je vérifie</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ce qui a été fait</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : les trois questions par lesquelles l’introduction commence avant toute délégation.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 300" role="img" aria-label="Trois niveaux : conversation, flux de travail, agent" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15">
 <rect x="30" y="40" width="200" height="90" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
