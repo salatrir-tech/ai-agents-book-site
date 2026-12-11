@@ -12,6 +12,22 @@ permalink: "/fr/chapter-9.html"
 <p class="lead">Un agent peut achever une tâche correctement et provoquer un problème parce qu'il avait un accès plus large que nécessaire, a traité un texte hostile comme des consignes, ou parce que personne n'a relu une action irréversible. La sécurité commence par la conception de la tâche et par ses limites.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Trois listes avant et après toute exécution" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Avant</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">données, droits, clés</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Pendant</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">outils, sources, arrêts</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Après</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">effet, journal, nettoyage</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : les trois listes que le chapitre 9 rassemble.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 340" role="img" aria-label="Les étapes de la réponse à un incident" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="14" y="24" width="118" height="58" rx="8" fill="#8c1c2b"/><text x="73" y="48" text-anchor="middle" fill="#fff" font-weight="700">1. Arrêter</text><text x="73" y="66" text-anchor="middle" fill="#f6dfe2" font-size="10.5">sans effacer les preuves</text>
