@@ -13,6 +13,14 @@ permalink: "/fr/index.html"
 <div class="note"><strong>Le livre est payant ; les résumés sont gratuits.</strong> L'édition augmentée compte 172 pages, en arabe, en PDF, à 19 dollars. Les résumés présentés ici sont introductifs, ne remplacent pas le livre et ne republient pas son texte. <a href="https://payhip.com/b/xb2ly" rel="noopener">La page du livre sur Payhip</a>.</div>
 <h2 id="articles">Articles</h2>
 <div class="cards">
+{% assign known = "intro,chapter-1,chapter-2,chapter-3,chapter-4,chapter-5,chapter-6,chapter-7,chapter-8,chapter-9,chapter-10,chapter-11,chapter-12,appendix" | split: "," %}
+{% assign plang = page.lang | default: "ar" %}
+{% assign extras = site.pages | where: "lang", plang | where_exp: "p", "p.slug" | sort: "title" %}
+{% for p in extras %}{% unless known contains p.slug %}<a class="card" href="{{ p.url }}" style="text-decoration:none;color:inherit;display:block">
+<h3>{{ p.title }}</h3>
+<p>{{ p.desc }}</p>
+<span style="color:var(--brand2);font-weight:700;font-size:.9rem">{% if plang == "ar" %}اقرأ{% else %}Read{% endif %} &rarr;</span></a>{% endunless %}{% endfor %}
+
 <a class="card" href="/fr/intro.html" style="text-decoration:none;color:inherit;display:block">
 <h3>Introduction : de l'usage de l'IA à la gestion d'agents — résumé</h3>
 <p>Résumé de l'introduction : la différence entre un assistant de conversation, un flux fixe et un agent, ce qui change dans le travail, pourquoi l'humain garde l'objectif et la responsabilité, et un court exercice pour choisir une tâche.</p>
