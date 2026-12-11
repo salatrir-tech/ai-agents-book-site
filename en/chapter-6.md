@@ -12,6 +12,25 @@ permalink: "/en/chapter-6.html"
 <p class="lead">How does an agent's task get from the conversation into email, a spreadsheet or the customer system, and how does the result come back to the right person? Connecting to applications makes actions possible, but a connection on its own does not decide what should be done.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="The four pieces of any agent-to-system connection" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">API</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">reads and writes</text>
+<rect x="200" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Webhook</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">a notice of an event</text>
+<rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">OAuth</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">limited delegation</text>
+<rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">MCP</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">a standard for tools</text>
+</g></svg>
+<figcaption>Drawn for this site: the four pieces chapter 6 separates before connecting any system.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 320" role="img" aria-label="The path of connecting an agent to a shop system" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
 <rect x="24" y="30" width="140" height="58" rx="8" fill="#0d3b66"/><text x="94" y="55" text-anchor="middle" fill="#fff" font-weight="700">Event</text><text x="94" y="74" text-anchor="middle" fill="#dbe7f0" font-size="11.5">webhook or polling</text>
