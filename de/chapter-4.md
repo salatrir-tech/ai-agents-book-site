@@ -11,6 +11,47 @@ permalink: "/de/chapter-4.html"
 
 <p class="lead">"Hilf mir beim Kundenservice" sagt nicht, was der Agent tut, wenn eine Beschwerde kommt, auf welche Information er sich stützen darf und wann er antwortet und wann er einen Menschen verlangt. Er kann sich entschuldigen und eine Erstattung versprechen, die das Unternehmen nie genehmigt hat, oder ein Lieferdatum für eine Bestellung erfinden, deren Daten er nicht hat.</p>
 
+<figure>
+<svg viewBox="0 0 760 262" role="img" aria-label="Die Anatomie nützlicher Anweisungen" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Rolle</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Verantwortung, kein Titel</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Ziel</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ein beobachtbares Ergebnis</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Kontext</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">nur was nötig ist</text>
+<rect x="15" y="142" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Ein- und Ausgaben</text>
+<text x="130" y="196" text-anchor="middle" fill="#5b6773" font-size="11">mit festen Feldern</text>
+<rect x="265" y="142" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Schritte</text>
+<text x="380" y="196" text-anchor="middle" fill="#5b6773" font-size="11">wo Reihenfolge zählt</text>
+<rect x="515" y="142" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Qualität</text>
+<text x="630" y="196" text-anchor="middle" fill="#5b6773" font-size="11">prüfbare Kriterien</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die Teile, mit denen Kapitel 4 Anweisungen anwendbar und prüfbar macht.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Drei Aussagen, die nicht verwechselt werden dürfen" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Ich weiß es nicht</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">Grenzen meines Wissens</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Ich fand es nicht</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">eine begrenzte Suche</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Die Quelle sagt</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">etwas Prüfbares</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: der Unterschied, auf dem Kapitel 4 zwischen drei ähnlichen Sätzen besteht.</figcaption>
+</figure>
+
 ## Vom allgemeinen Satz zur prüfbaren Arbeitsweise
 
 Systemanweisungen sind die stabilen Regeln, die das Verhalten eines Agenten über Aufgaben hinweg leiten: seine Rolle, der Umfang seiner Arbeit und wie er mit Information umgeht. Eine Plattform nennt sie vielleicht Entwickleranweisungen oder Systemnachricht; die Idee ist dieselbe, Regeln, die über der Anfrage des Nutzers im Gespräch stehen.
