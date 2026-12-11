@@ -2,7 +2,7 @@
 {% assign L = site.data.site.langs | where: "code", plang | first %}
 {% assign S = site.data.strings[plang] %}
 <header class="site"><div class="wrap bar">
-<a class="brand" href="{{ L.hub }}">{{ S.site }}</a>
+<a class="brand" href="{{ L.hub }}"><img class="cover-thumb" src="{% if plang == 'ar' %}https://pe56d.s3.amazonaws.com/o_1k9d9et5brev1arj1i3cad91vaq1f.jpg{% else %}https://storymint.xyz/covers/ai-agents-en.jpg{% endif %}" alt="{% if plang == 'ar' %}غلاف كتاب كيف أدير وكلاء الذكاء الاصطناعي؟{% else %}Cover of the book How Do I Manage AI Agents?{% endif %}" width="34" height="48">{{ S.site }}</a>
 <nav><a href="{{ L.hub }}">{{ S.nav_home }}</a><a href="{{ L.hub }}#articles">{{ S.nav_articles }}</a><a href="{% if L.prefix == "" %}/about.html{% else %}/{{ L.prefix }}/about.html{% endif %}">{{ S.nav_about }}</a></nav>
 {% include switcher.html %}
 </div></header>
