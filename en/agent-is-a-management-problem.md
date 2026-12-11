@@ -8,6 +8,37 @@ og: "/og-default.png"
 permalink: "/en/agent-is-a-management-problem.html"
 ---
 
+<figure>
+<svg viewBox="0 0 760 204" role="img" aria-label="Two ways of working with AI: asking a model for text, and directing an agent towards a result" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<text x="380" y="24" text-anchor="middle" fill="#5b6773" font-size="13" font-weight="700">Asking a model</text>
+<rect x="60" y="38" width="180" height="54" rx="10" fill="#eef5f9" stroke="#0d3b66" stroke-width="1"/>
+<text x="150" y="62" text-anchor="middle" fill="#0d3b66" font-size="12" font-weight="700">Your request</text>
+<text x="150" y="80" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">a sentence</text>
+<line x1="248" y1="65" x2="318" y2="65" stroke="#1d7874" stroke-width="2"/><polygon points="318,65 310,60 310,70" fill="#1d7874"/>
+<rect x="326" y="38" width="180" height="54" rx="10" fill="#eef5f9" stroke="#0d3b66" stroke-width="1"/>
+<text x="416" y="62" text-anchor="middle" fill="#0d3b66" font-size="12" font-weight="700">The model</text>
+<text x="416" y="80" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">one response</text>
+<line x1="514" y1="65" x2="584" y2="65" stroke="#1d7874" stroke-width="2"/><polygon points="584,65 576,60 576,70" fill="#1d7874"/>
+<rect x="592" y="38" width="120" height="54" rx="10" fill="#eef5f9" stroke="#0d3b66" stroke-width="1"/>
+<text x="652" y="62" text-anchor="middle" fill="#0d3b66" font-size="12" font-weight="700">Text</text>
+<text x="652" y="80" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">you read it</text>
+<text x="380" y="124" text-anchor="middle" fill="#1d7874" font-size="13" font-weight="700">Directing an agent</text>
+<rect x="60" y="138" width="180" height="54" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="1"/>
+<text x="150" y="162" text-anchor="middle" fill="#0d3b66" font-size="12" font-weight="700">A goal</text>
+<text x="150" y="180" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">and the limits</text>
+<line x1="248" y1="165" x2="318" y2="165" stroke="#1d7874" stroke-width="2"/><polygon points="318,165 310,160 310,170" fill="#1d7874"/>
+<rect x="326" y="138" width="180" height="54" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="1"/>
+<text x="416" y="162" text-anchor="middle" fill="#0d3b66" font-size="12" font-weight="700">The agent</text>
+<text x="416" y="180" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">acts, checks</text>
+<line x1="514" y1="165" x2="584" y2="165" stroke="#1d7874" stroke-width="2"/><polygon points="584,165 576,160 576,170" fill="#1d7874"/>
+<rect x="592" y="138" width="120" height="54" rx="10" fill="#e6f4f1" stroke="#1d7874" stroke-width="2"/>
+<text x="652" y="162" text-anchor="middle" fill="#0d3b66" font-size="12" font-weight="700">Result</text>
+<text x="652" y="180" text-anchor="middle" fill="#5b6773" font-size="11" font-weight="400">you verify</text>
+</g></svg>
+<figcaption>The top row ends with text you read. The bottom row ends with a result you have to check, which is why it is a management job.</figcaption>
+</figure>
+
 Most people meet AI in a chat window. They type a request, they get text, and tomorrow they start again from nothing. That habit is hard to unlearn, and it is the main reason so many agent projects stall: people treat an agent as a better prompt box, when it is closer to a new employee who works very fast, never gets bored, and cannot tell when it is about to do something expensive.
 
 An agent differs from a model in one decisive way. The model produces a response. The agent directs its own steps and uses tools within limits you set, then observes the result and decides what to do next. That loop is what makes agents useful, and it is also what makes them a management problem. You are no longer choosing words; you are choosing goals, permissions, stop conditions, and how you will check the work.
