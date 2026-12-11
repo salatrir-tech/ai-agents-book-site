@@ -12,6 +12,22 @@ permalink: "/de/chapter-2.html"
 <p class="lead">"Verbessere den Kundenservice" beschreibt einen Wunsch. Es nennt keine Arbeit, die jemand übergeben oder beurteilen kann. Ein Agent liest daraus schnelleres Antworten, ein anderer Beschwerdeanalyse, ein dritter das Ändern der automatischen Antwort, und es gibt keine gemeinsame Prüfung, ob die Aufgabe erledigt ist.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Drei Entscheidungsklassen bei unklarer Information" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Weiter</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">die Information reicht</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Fragen</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">die Lücke ist füllbar</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Anhalten und eskalieren</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ein Recht, Geld, ein Kunde</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die drei Entscheidungsklassen, die Kapitel 2 für Mehrdeutigkeit definiert.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 170" role="img" aria-label="Die vier Elemente jeder delegierten Aufgabe" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14">
 <rect x="22" y="34" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
