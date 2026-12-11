@@ -12,6 +12,22 @@ permalink: "/fr/chapter-11.html"
 <p class="lead">Comment passer de l'idée « utilisons l'IA » à une petite équipe qui fait un travail précis, avec des permissions maîtrisées, dont on peut mesurer le bénéfice ou qu'on peut arrêter ? Le chapitre construit un modèle d'exploitation complet pour une entreprise imaginaire.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Le plan de 30, 60 et 90 jours" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">1–30</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">base, instructions, tests</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">31–60</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">exploitation avec revue</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">61–90</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">élargir ou arrêter</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : les étapes du plan que construit le chapitre 11.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="La structure du projet du chapitre 11" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12">
 <rect x="14" y="22" width="176" height="72" rx="8" fill="#0d3b66"/><text x="102" y="48" text-anchor="middle" fill="#fff" font-weight="700">Le problème</text><text x="102" y="68" text-anchor="middle" fill="#dbe7f0" font-size="11">boutique, messages</text><text x="102" y="84" text-anchor="middle" fill="#dbe7f0" font-size="11">répétés</text>
