@@ -11,6 +11,53 @@ permalink: "/de/chapter-3.html"
 
 <p class="lead">Eine Rolle ist eine Menge wiederkehrender Ergebnisse, Verantwortungen und Berechtigungen, gebunden an ein Ziel. Ein Agent ist eine technische Ausführung, die ein Modell, Werkzeuge und Anweisungen nutzt, um einen Teil der Arbeit zu erledigen. Eine Rolle kann also von einem Menschen und einem Agenten gemeinsam getragen werden, und ein klassisches Werkzeug kann einen Teil einer Rolle erfüllen, ohne ein Agent zu sein. Die Verwechslung, die es zu vermeiden gilt, ist die zwischen "Wer antwortet für das Ergebnis?" und "Welches Programm führt den Schritt aus?".</p>
 
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Die vier Marken der Verantwortungsmatrix" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Ausführend</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">wer die Arbeit tut</text>
+<rect x="200" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Letzte Freigabe</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">genau eine je Ausgabe</text>
+<rect x="390" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Beraten</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">vorher gefragt</text>
+<rect x="580" y="28" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Informiert</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">danach erfahren</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die vier Marken, die Kapitel 3 in der Verantwortungsmatrix nutzt.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 262" role="img" aria-label="Die Felder einer Rollenkarte, bevor ein Agent gebaut wird" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Zweck</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">das Problem</text>
+<rect x="200" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Eingaben</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">und ihre Quelle</text>
+<rect x="390" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Ausgaben</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">und ihre Form</text>
+<rect x="580" y="28" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Abnahme</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">wie beurteilt</text>
+<rect x="10" y="142" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Rechte</text>
+<text x="95" y="196" text-anchor="middle" fill="#5b6773" font-size="11">was erlaubt ist</text>
+<rect x="200" y="142" width="170" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Verboten</text>
+<text x="285" y="196" text-anchor="middle" fill="#5b6773" font-size="11">was nicht</text>
+<rect x="390" y="142" width="170" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="475" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Eskalation</text>
+<text x="475" y="196" text-anchor="middle" fill="#5b6773" font-size="11">wann er stoppt</text>
+</g></svg>
+<figcaption>Für diese Website gezeichnet: die Rollenkarte aus Kapitel 3, ausgefüllt bevor etwas gebaut wird.</figcaption>
+</figure>
+
 ## Die Arbeit zeichnen, bevor Namen kommen
 
 Beginne damit, den Ablauf aufzuschreiben, wie er heute geschieht. Er kann mit einer Produktfrage beginnen, mit einer Notiz eines Kunden oder mit einer ungewöhnlichen Verkaufszahl. Kontext wird gesammelt, dann wird eine Antwort, eine Kampagne oder eine betriebliche Aufgabe vorgeschlagen, dann prüft eine verantwortliche Person das Ergebnis, dann wird festgehalten, was geschah. Dieses Bild zeigt die Übergabepunkte, die es zu ordnen lohnt, statt jede Tätigkeit in einen eigenen Agenten zu verwandeln.
