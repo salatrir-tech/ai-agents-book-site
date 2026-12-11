@@ -13,6 +13,14 @@ permalink: "/de/index.html"
 <div class="note"><strong>Das Buch ist kostenpflichtig, die Zusammenfassungen sind kostenlos.</strong> Die erweiterte Ausgabe hat 172 Seiten, auf Arabisch, als PDF, für 19 Dollar. Die Zusammenfassungen hier sind einführend, ersetzen das Buch nicht und geben seinen Text nicht wieder. <a href="https://payhip.com/b/xb2ly" rel="noopener">Die Seite des Buches bei Payhip</a>.</div>
 <h2 id="articles">Artikel</h2>
 <div class="cards">
+{% assign known = "intro,chapter-1,chapter-2,chapter-3,chapter-4,chapter-5,chapter-6,chapter-7,chapter-8,chapter-9,chapter-10,chapter-11,chapter-12,appendix" | split: "," %}
+{% assign plang = page.lang | default: "ar" %}
+{% assign extras = site.pages | where: "lang", plang | where_exp: "p", "p.slug" | sort: "title" %}
+{% for p in extras %}{% unless known contains p.slug %}<a class="card" href="{{ p.url }}" style="text-decoration:none;color:inherit;display:block">
+<h3>{{ p.title }}</h3>
+<p>{{ p.desc }}</p>
+<span style="color:var(--brand2);font-weight:700;font-size:.9rem">{% if plang == "ar" %}اقرأ{% else %}Read{% endif %} &rarr;</span></a>{% endunless %}{% endfor %}
+
 <a class="card" href="/de/intro.html" style="text-decoration:none;color:inherit;display:block">
 <h3>Einleitung: vom Nutzen der KI zum Führen von Agenten — Zusammenfassung</h3>
 <p>Zusammenfassung der Einleitung: der Unterschied zwischen Chat-Assistent, festem Workflow und Agent, was sich in der Arbeit ändert, warum der Mensch Ziel und Verantwortung behält und eine kurze Übung zur Auswahl einer Aufgabe.</p>
