@@ -12,6 +12,22 @@ permalink: "/intro.html"
 <p class="lead">الكتاب لا يبدأ بسؤال «كيف أستخدم الذكاء الاصطناعي؟» بل بسؤال أعمق: ما النتيجة التي أريدها، وما مقدار العمل الذي أستطيع إسناده إلى نظام ذكي، وكيف أتحقق مما أنجزه؟</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="ثلاثة أسئلة قبل تسليم أي عمل" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">أي نتيجة أريد</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ومن سيستخدمها</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">كم أسلّم</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">وما يبقى لي</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">كيف أتحقق</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">من الذي فعله</text>
+</g></svg>
+<figcaption>مرسوم لهذا الموقع: الأسئلة الثلاثة التي تفتح بها المقدمة قبل تفويض أي عمل.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 300" role="img" aria-label="ثلاثة مستويات: محادثة، سير عمل، وكيل" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="15">
 <rect x="530" y="40" width="200" height="90" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
