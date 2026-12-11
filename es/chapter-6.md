@@ -12,6 +12,25 @@ permalink: "/es/chapter-6.html"
 <p class="lead">¿Cómo pasa la tarea de un agente de la conversación al correo, a una hoja de cálculo o al sistema de clientes, y cómo vuelve el resultado a la persona correcta? Conectarse a las aplicaciones hace posibles las acciones, pero una conexión por sí sola no decide qué hay que hacer.</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Las cuatro piezas de cualquier conexión agente-sistema" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="10" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="95" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">API</text>
+<text x="95" y="82" text-anchor="middle" fill="#5b6773" font-size="11">lee y escribe</text>
+<rect x="200" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="285" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Webhook</text>
+<text x="285" y="82" text-anchor="middle" fill="#5b6773" font-size="11">un aviso de evento</text>
+<rect x="390" y="28" width="170" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="475" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">OAuth</text>
+<text x="475" y="82" text-anchor="middle" fill="#5b6773" font-size="11">delegación limitada</text>
+<rect x="580" y="28" width="170" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="665" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">MCP</text>
+<text x="665" y="82" text-anchor="middle" fill="#5b6773" font-size="11">estándar de herramientas</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: las cuatro piezas que el capítulo 6 separa antes de conectar un sistema.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 320" role="img" aria-label="El camino de conectar un agente con el sistema de una tienda" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5">
 <rect x="24" y="30" width="140" height="58" rx="8" fill="#0d3b66"/><text x="94" y="55" text-anchor="middle" fill="#fff" font-weight="700">Evento</text><text x="94" y="74" text-anchor="middle" fill="#dbe7f0" font-size="11.5">webhook o sondeo</text>
