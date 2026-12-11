@@ -12,6 +12,22 @@ permalink: "/en/intro.html"
 <p class="lead">The book does not open with "how do I use AI?". It opens with a harder question: what result do I want, how much of the work can I hand to a system, and how will I check what it did?</p>
 
 <figure>
+<svg viewBox="0 0 760 144" role="img" aria-label="Three questions before handing over any work" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">What result do I want</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">and who uses it</text>
+<rect x="265" y="28" width="230" height="92" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">How much do I hand over</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">and what stays mine</text>
+<rect x="515" y="28" width="230" height="92" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">How will I check</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">what it actually did</text>
+</g></svg>
+<figcaption>Drawn for this site: the three questions the introduction opens with before any work is delegated.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 300" role="img" aria-label="Three levels: chat, workflow, agent" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15">
 <rect x="30" y="40" width="200" height="90" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
