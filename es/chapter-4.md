@@ -11,6 +11,47 @@ permalink: "/es/chapter-4.html"
 
 <p class="lead">"Ayúdame con la atención al cliente" no dice qué hace el agente cuando llega una reclamación, en qué información puede apoyarse, ni cuándo contesta y cuándo pide una persona. Puede disculparse y prometer un reembolso que la empresa nunca autorizó, o inventar una fecha de llegada para un pedido cuyos datos no tiene.</p>
 
+<figure>
+<svg viewBox="0 0 760 262" role="img" aria-label="La anatomía de unas instrucciones útiles" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Rol</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">una responsabilidad, no un título</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Meta</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">un resultado observable</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Contexto</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">solo lo necesario</text>
+<rect x="15" y="142" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Entradas y salidas</text>
+<text x="130" y="196" text-anchor="middle" fill="#5b6773" font-size="11">con campos nombrados</text>
+<rect x="265" y="142" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Pasos</text>
+<text x="380" y="196" text-anchor="middle" fill="#5b6773" font-size="11">donde el orden importa</text>
+<rect x="515" y="142" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Calidad</text>
+<text x="630" y="196" text-anchor="middle" fill="#5b6773" font-size="11">criterios comprobables</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: las partes con las que el capítulo 4 hace las instrucciones aplicables y comprobables.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Tres frases que no deben confundirse" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">No lo sé</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">los límites de mi conocimiento</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">No lo encontré</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">una búsqueda limitada</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">La fuente dice</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">algo revisable</text>
+</g></svg>
+<figcaption>Dibujado para este sitio: la diferencia que el capítulo 4 exige entre tres frases parecidas.</figcaption>
+</figure>
+
 ## De una frase general a un método comprobable
 
 Las instrucciones de sistema son las reglas estables que guían el comportamiento de un agente en todas sus tareas: su papel, el alcance de su trabajo y cómo trata la información. Una plataforma puede llamarlas instrucciones de desarrollador o mensaje de sistema; la idea es la misma, reglas que están por encima de la petición del usuario en la conversación.
