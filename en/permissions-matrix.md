@@ -2,8 +2,8 @@
 layout: "article"
 lang: "en"
 slug: "permissions-matrix"
-title: The permissions matrix: what your AI agent may and may not do
-desc: A one-page document that decides, before anything runs, which actions an agent can take alone, which need approval, and which are off limits entirely.
+title: "The permissions matrix: what your AI agent may and may not do"
+desc: "A one-page document that decides, before anything runs, which actions an agent can take alone, which need approval, and which are off limits entirely."
 og: "/og-default.png"
 permalink: "/en/permissions-matrix.html"
 ---
