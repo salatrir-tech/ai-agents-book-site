@@ -12,6 +12,47 @@ permalink: "/chapter-4.html"
 <p class="lead">«ساعدني في خدمة العملاء» عبارة مفهومة للإنسان، لكنها لا تقول للوكيل ما يفعله عند وصول شكوى، ولا ما يعتمد عليه، ولا متى يسأل. الإدارة الجيدة تبدأ بتعليمات تجعل المهمة وحدودها مرئية.</p>
 
 <figure>
+<svg viewBox="0 0 760 262" role="img" aria-label="تشريح التعليمات المفيدة" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">الدور</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">مسؤولية لا لقب</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">الهدف</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">نتيجة قابلة للقياس</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">السياق</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">ما يلزم فقط</text>
+<rect x="15" y="142" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">المدخلات والمخرجات</text>
+<text x="130" y="196" text-anchor="middle" fill="#5b6773" font-size="11">بحقول محددة</text>
+<rect x="265" y="142" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">الخطوات</text>
+<text x="380" y="196" text-anchor="middle" fill="#5b6773" font-size="11">حيث يهم الترتيب</text>
+<rect x="515" y="142" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">معايير الجودة</text>
+<text x="630" y="196" text-anchor="middle" fill="#5b6773" font-size="11">ما يمكن فحصه</text>
+</g></svg>
+<figcaption>مرسوم لهذا الموقع: أجزاء التعليمات التي يجعلها الفصل 4 قابلة للتنفيذ والفحص.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="ثلاث عبارات يجب ألا تختلط" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">لا أعرف</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">حدود معرفتي</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">لم أجده</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">بحث محدود</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">المصدر يقول</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">يمكن مراجعته</text>
+</g></svg>
+<figcaption>مرسوم لهذا الموقع: الفرق الذي يشترطه الفصل 4 بين ثلاث عبارات تبدو متشابهة.</figcaption>
+</figure>
+
+<figure>
 <svg viewBox="0 0 760 330" role="img" aria-label="أجزاء قالب التعليمات" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
 <g font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="13">
 <rect x="30" y="26" width="220" height="52" rx="8" fill="#0d3b66"/><text x="140" y="58" text-anchor="middle" fill="#fff" font-weight="700">الدور: مسؤولية لا لقب</text>
