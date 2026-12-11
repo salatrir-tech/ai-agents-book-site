@@ -11,6 +11,47 @@ permalink: "/fr/chapter-4.html"
 
 <p class="lead">« Aide-moi pour le service client » ne dit pas ce que l'agent fait quand une réclamation arrive, sur quelle information il peut s'appuyer, ni quand il répond et quand il demande une personne. Il risque de s'excuser et de promettre un remboursement que l'entreprise n'a jamais autorisé, ou d'inventer une date de livraison pour une commande dont il ne détient pas les données.</p>
 
+<figure>
+<svg viewBox="0 0 760 262" role="img" aria-label="L’anatomie d’instructions utiles" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Rôle</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">une responsabilité, pas un titre</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">But</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">un résultat observable</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Contexte</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">seulement le nécessaire</text>
+<rect x="15" y="142" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Entrées et sorties</text>
+<text x="130" y="196" text-anchor="middle" fill="#5b6773" font-size="11">avec des champs nommés</text>
+<rect x="265" y="142" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Étapes</text>
+<text x="380" y="196" text-anchor="middle" fill="#5b6773" font-size="11">quand l’ordre compte</text>
+<rect x="515" y="142" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="172" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Qualité</text>
+<text x="630" y="196" text-anchor="middle" fill="#5b6773" font-size="11">des critères vérifiables</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : les parties avec lesquelles le chapitre 4 rend les instructions applicables et vérifiables.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 760 148" role="img" aria-label="Trois énoncés à ne pas confondre" style="width:100%;height:auto;background:#fff;border:1px solid #e2e8ee;border-radius:.7rem">
+<g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect x="15" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="130" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Je ne sais pas</text>
+<text x="130" y="82" text-anchor="middle" fill="#5b6773" font-size="11">les limites de mes connaissances</text>
+<rect x="265" y="28" width="230" height="96" rx="10" fill="#eef5f9" stroke="#0d3b66"/>
+<text x="380" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">Je ne l’ai pas trouvé</text>
+<text x="380" y="82" text-anchor="middle" fill="#5b6773" font-size="11">une recherche limitée</text>
+<rect x="515" y="28" width="230" height="96" rx="10" fill="#e6f4f1" stroke="#0d3b66" stroke-width="2"/>
+<text x="630" y="58" text-anchor="middle" fill="#0d3b66" font-weight="700" font-size="14">La source dit</text>
+<text x="630" y="82" text-anchor="middle" fill="#5b6773" font-size="11">du vérifiable</text>
+</g></svg>
+<figcaption>Dessiné pour ce site : la différence que le chapitre 4 exige entre trois énoncés qui se ressemblent.</figcaption>
+</figure>
+
 ## D'une phrase générale à une méthode vérifiable
 
 Les consignes système sont les règles stables qui guident le comportement d'un agent d'une tâche à l'autre : son rôle, le périmètre de son travail et sa façon de traiter l'information. Une plateforme peut les appeler consignes de développement ou message système ; l'idée est la même, des règles qui se situent au-dessus de la demande de l'utilisateur dans la conversation.
