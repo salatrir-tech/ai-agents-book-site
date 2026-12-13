@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="GPT6">
+  <rect x="1.5" y="1.5" width="37" height="37" rx="9" fill="#2b2f6b"/>
+  <circle cx="20" cy="20" r="3.4" fill="#f5c451"/>
+  <g stroke="#ffffff" stroke-width="2" fill="none" opacity=".9">
+    <path d="M20 16.6V11.5M20 23.4V28.5M16.9 18.4 12.6 15.9M23.1 18.4 27.4 15.9M16.9 21.6 12.6 24.1M23.1 21.6 27.4 24.1"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="20" cy="10.5" r="2.1"/><circle cx="20" cy="29.5" r="2.1"/>
+    <circle cx="11.8" cy="15.2" r="2.1"/><circle cx="28.2" cy="15.2" r="2.1"/>
+    <circle cx="11.8" cy="24.8" r="2.1"/><circle cx="28.2" cy="24.8" r="2.1"/>
+  </g>
+</svg>
