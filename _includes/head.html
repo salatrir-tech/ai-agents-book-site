@@ -4,14 +4,14 @@
 {% assign plang = page.lang | default: "ar" %}
 {% assign avail = page.available %}{% unless avail %}{% assign avail = plang | split: "," %}{% endunless %}
 {% assign L = site.data.site.langs | where: "code", plang | first %}
-{% assign url = site.url | append: page.url %}
+{% assign purl = page.url | replace: "index.html", "" | replace: ".html", "" %}{% assign url = site.url | append: purl %}
 <title>{{ page.title }}</title>
 <meta name="description" content="{{ page.desc }}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="canonical" href="{{ url }}">
 {% if page.slug %}{% for lc in site.data.site.langs %}{% if lc.prefix == "" %}{% assign hp = "/" | append: page.slug | append: ".html" %}{% else %}{% assign hp = "/" | append: lc.prefix | append: "/" | append: page.slug | append: ".html" %}{% endif %}{% assign hit = site.pages | where: "url", hp | first %}{% if hit %}
-<link rel="alternate" hreflang="{{ lc.code }}" href="{{ site.url }}{{ hp }}">
+<link rel="alternate" hreflang="{{ lc.code }}" href="{{ site.url }}{{ hp | replace: "index.html", "" | replace: ".html", "" }}">
 {% endif %}{% endfor %}{% endif %}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="AI Agents">
