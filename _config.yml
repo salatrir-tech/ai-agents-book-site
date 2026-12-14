@@ -3,14 +3,12 @@ description: "ملخّصات كتاب «كيف أدير وكلاء الذكاء 
 url: "https://gpt6.agency"
 baseurl: ""
 markdown: kramdown
-plugins:
-  - jekyll-sitemap
+plugins: []
 exclude:
   - README.md
   - index.html.bak
   - about.html.bak
   - style.css
-  - sitemap.xml
   - intro.html
   - appendix.html
   - chapter-1.html
