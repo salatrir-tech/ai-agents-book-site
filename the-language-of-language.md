@@ -26,7 +26,12 @@ permalink: "/the-language-of-language.html"
 <h2>ما هي وما ليست</h2>
 <p>هي رواية، لا دراسة. الأطروحة يحملها السرد، ولا شخصية فيها شخص حقيقي. وفي آخرها ملحق يفصل بصراحة بين ما هو موثّق، وما هو فرضية بحثية، وما هو خيال روائي، حتى يجد القارئ الذي يريد الوقائع وقائعه.</p>
 
-<h2>النسختان</h2>
-<p>النسخة العربية ٤٤٩ صفحة، ٦٥٬٠٠٠ كلمة، أربعون فصلًا وخمسة نصوص بلسان اللغة نفسها، PDF من اليمين إلى اليسار بخط عربي مضمّن وفهرس بأرقام صفحات، مع EPUB. والنسخة الإنكليزية ٣٢٧ صفحة. كلتاهما بـ ١٢ دولارًا وتصل فورًا بعد الدفع.</p>
-
+<h2>النسخ الخمس</h2>
+<ul>
+<li>العربية — لغة اللغة · 449 صفحة، من اليمين إلى اليسار — <a href="https://payhip.com/b/HWYID" rel="noopener">Payhip</a> · <a href="https://ogermaroc.gumroad.com/l/lughat-al-lugha" rel="noopener">Gumroad</a></li>
+<li>English — The Language of Language · 327 pages — <a href="https://payhip.com/b/EakhY" rel="noopener">Payhip</a> · <a href="https://ogermaroc.gumroad.com/l/the-language-of-language" rel="noopener">Gumroad</a></li>
+<li>Français — La langue de la langue · 345 pages — <a href="https://payhip.com/b/1pW4F" rel="noopener">Payhip</a> · <a href="https://ogermaroc.gumroad.com/l/la-langue-de-la-langue" rel="noopener">Gumroad</a></li>
+<li>Español — La lengua de la lengua · 318 pages — <a href="https://payhip.com/b/sV17u" rel="noopener">Payhip</a> · <a href="https://ogermaroc.gumroad.com/l/la-lengua-de-la-lengua" rel="noopener">Gumroad</a></li>
+<li>Deutsch — Die Sprache der Sprache · 349 Seiten — <a href="https://payhip.com/b/DPKs9" rel="noopener">Payhip</a> · <a href="https://ogermaroc.gumroad.com/l/die-sprache-der-sprache" rel="noopener">Gumroad</a></li>
+</ul>
 <div class="note"><strong>الكتاب مدفوع، وهذه الصفحة مجانية.</strong> هذه مقالة عن الرواية، وليست مقتطفًا منها. <a href="https://payhip.com/b/HWYID" rel="noopener">النسخة العربية على Payhip</a> · <a href="https://payhip.com/b/EakhY" rel="noopener">النسخة الإنكليزية</a> · <a href="https://ogermaroc.gumroad.com/l/lughat-al-lugha" rel="noopener">Gumroad</a></div>
