@@ -20,6 +20,7 @@ p{margin:0 0 1.1rem}
 a{color:#0b5f8a}
 figure{margin:1.8rem 0}
 figure img{width:100%;height:auto;border-radius:.7rem;display:block;border:1px solid var(--line);background:#fff}
+article img{max-width:100%;height:auto;display:block;border-radius:.7rem;border:1px solid var(--line);margin:0 0 1.4rem}
 figcaption{font-size:.9rem;color:var(--muted);margin-top:.5rem}
 .note{background:#f4f7fa;border-right:4px solid var(--brand2);padding:.9rem 1rem;border-radius:.5rem;font-size:.95rem;color:#33414f;margin:1.6rem 0}
 .buy{background:var(--brand);color:#fff;border-radius:1rem;padding:1.5rem;margin:2rem 0}
