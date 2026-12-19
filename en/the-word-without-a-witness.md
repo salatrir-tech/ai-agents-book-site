@@ -8,6 +8,8 @@ available: [ar, en]
 permalink: "/en/the-word-without-a-witness.html"
 ---
 
+![The word without a witness: why a model cannot bear testimony](/assets/uploads/en-03-witness-card.png)
+
 The question is not whether a model "feels". It is whether it can be asked. And the difference between those two questions is the difference between a well-formed sentence and one somebody said.
 
 A large language model, in the simplest accurate description, is a machine that predicts the next word from what came before, having studied millions of texts. "Attention Is All You Need" (Vaswani et al., 2017, arXiv:1706.03762), the paper most of these models rest on, was not about meaning or understanding; it was about computational efficiency. Good next-word prediction produces fluent sentences, because fluency itself is a repeated pattern in the corpus.

@@ -8,6 +8,8 @@ available: [ar, en]
 permalink: "/en/five-testable-questions.html"
 ---
 
+![Five testable questions: how to hold an AI company to account in your own language](/assets/uploads/en-06-questions-card.png)
+
 Public argument about AI mostly runs on untestable questions: will it take over, will it understand, will it end work? All are answered with a position, not a document. Accountability needs something else: questions that can be asked of whoever holds decision power, and whose answers can be measured.
 
 These five come from the study *The Word Without a Speaker*, and can be put to any company building a broad language system, and to any institution regulating one.

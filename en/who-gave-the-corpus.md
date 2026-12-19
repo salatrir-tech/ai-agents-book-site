@@ -8,6 +8,8 @@ available: [ar, en]
 permalink: "/en/who-gave-the-corpus.html"
 ---
 
+![Who gave the corpus? Consent and ownership in the age of model training](/assets/uploads/en-01-corpus-card.png)
+
 In courts on three continents the question is the same: may someone building a model read everything published openly and use it for training? And does an "opt-out" answer anything for a writer who does not know they are in the corpus?
 
 Start with a technical document, not a philosophy. "The Pile" (Gao et al., 2021) describes an 825 GB English text collection built from 22 subsets: Wikipedia, legal texts, scientific papers, the proceedings of the European Parliament, Enron's internal emails, and a book collection called Books3. The paper is neither a leak nor a secret document. It is an ordinary research paper stating plainly what is in the corpus.

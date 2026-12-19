@@ -8,6 +8,8 @@ available: [ar, en]
 permalink: "/en/two-hundred-languages.html"
 ---
 
+![Two hundred languages are not the world](/assets/uploads/en-02-languages-card.png)
+
 Machine translation has genuinely improved in ten years. But the question that concerns your language is not "has it improved?" It is "did you get in?"
 
 In 2016 Google published a paper on its neural machine translation system (GNMT), describing a move from phrase-based translation to a deep network with eight encoder and eight decoder layers (arXiv:1609.08144). The paper itself admits two problems: computational cost, and difficulty with "rare words". In 2017 came "Attention Is All You Need", which changed the architecture everything is built on (arXiv:1706.03762).

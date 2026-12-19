@@ -8,6 +8,8 @@ available: [ar, en]
 permalink: "/en/documented-and-scenario.html"
 ---
 
+![Recursive improvement: what is documented and what is a scenario](/assets/uploads/en-04-scenario-card.png)
+
 "Recursive self-improvement" is an old idea in writing about intelligent machines: a system that improves itself, becomes better at improving itself, and accelerates beyond any human estimate. It is the idea behind the most exciting scenarios, and the most confused.
 
 Three things need separating: what companies document about using systems to build systems, what policy frameworks say about thresholds, and what is a scenario written in the future tense.

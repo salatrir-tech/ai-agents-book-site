@@ -8,6 +8,8 @@ available: [ar, en]
 permalink: "/en/who-owns-the-standard.html"
 ---
 
+![Who owns the standard language?](/assets/uploads/en-05-standard-card.png)
+
 Arabic is not one language in daily use but two levels living side by side: a written standard taught in school and used in administration, news and law, and dialects spoken at home, in the market, in the street. The coexistence is a descriptive commonplace of Arabic linguistics, though its evaluation is contested.
 
 What matters here is that three forces act on this language at once.
