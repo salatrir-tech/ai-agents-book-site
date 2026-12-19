@@ -26,7 +26,12 @@ permalink: "/es/the-language-of-language.html"
 <h2>Qué es y qué no es</h2>
 <p>Es una novela, no un estudio. El relato lleva la tesis, y ningún personaje es una persona real. El apéndice final separa con claridad lo documentado, lo que es hipótesis de investigación y lo que es ficción, para que el lector que busca los hechos los encuentre etiquetados.</p>
 
-<h2>Las dos ediciones</h2>
-<p>La edición árabe tiene 449 páginas, 65.000 palabras, cuarenta capítulos y cinco textos en la voz de la propia lengua, en PDF de derecha a izquierda con fuente árabe incrustada e índice con números de página. La edición inglesa tiene 327 páginas. Las dos cuestan 12 dólares, en PDF y EPUB, y llegan inmediatamente después del pago.</p>
-
+<h2>Las cinco ediciones</h2>
+<ul>
+<li>العربية — لغة اللغة · 449 صفحة، من اليمين إلى اليسار — <a href="https://payhip.com/b/HWYID" rel="noopener">Payhip</a> · <a href="https://ogermaroc.gumroad.com/l/lughat-al-lugha" rel="noopener">Gumroad</a></li>
+<li>English — The Language of Language · 327 pages — <a href="https://payhip.com/b/EakhY" rel="noopener">Payhip</a> · <a href="https://ogermaroc.gumroad.com/l/the-language-of-language" rel="noopener">Gumroad</a></li>
+<li>Français — La langue de la langue · 345 pages — <a href="https://payhip.com/b/1pW4F" rel="noopener">Payhip</a> · <a href="https://ogermaroc.gumroad.com/l/la-langue-de-la-langue" rel="noopener">Gumroad</a></li>
+<li>Español — La lengua de la lengua · 318 pages — <a href="https://payhip.com/b/sV17u" rel="noopener">Payhip</a> · <a href="https://ogermaroc.gumroad.com/l/la-lengua-de-la-lengua" rel="noopener">Gumroad</a></li>
+<li>Deutsch — Die Sprache der Sprache · 349 Seiten — <a href="https://payhip.com/b/DPKs9" rel="noopener">Payhip</a> · <a href="https://ogermaroc.gumroad.com/l/die-sprache-der-sprache" rel="noopener">Gumroad</a></li>
+</ul>
 <div class="note"><strong>El libro es de pago; esta página es gratuita.</strong> Es un artículo sobre la novela, no un extracto. <a href="https://payhip.com/b/EakhY" rel="noopener">La edición inglesa en Payhip</a> · <a href="https://payhip.com/b/HWYID" rel="noopener">La edición árabe</a> · <a href="https://ogermaroc.gumroad.com/l/the-language-of-language" rel="noopener">Gumroad</a></div>
