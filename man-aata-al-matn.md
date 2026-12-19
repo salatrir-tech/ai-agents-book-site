@@ -8,7 +8,7 @@ available: [ar]
 permalink: "/man-aata-al-matn.html"
 ---
 
-![من أعطى المتن؟ الرضا والملكية في عصر تدريب النماذج](/assets/uploads/man-aata-al-matn-card.png)
+![من أعطى المتن؟ الرضا والملكية في عصر تدريب النماذج](/assets/uploads/ar-01-consent-card.png)
 
 
 # من أعطى المتن؟ الرضا والملكية في عصر تدريب النماذج
